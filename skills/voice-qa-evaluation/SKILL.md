@@ -1,1 +1,42 @@
-LS0tCm5hbWU6IHZvaWNlLXFhLWV2YWx1YXRpb24KZGVzY3JpcHRpb246IOivremfsyBBZ2VudCDotKjmo4DkuI7or4TliIbvvJrovazlhpnjgIHmhI/lm77mraPnoa7mgKfjgIHlt6XlhbfosIPnlKjkuI7kvZPpqoznu7TluqbjgIIKLS0tCgojIHZvaWNlLXFhLWV2YWx1YXRpb24KCj4g6K+t6Z+zIEFnZW50IOi0qOajgOS4juivhOWIhu+8mui9rOWGmeOAgeaEj+Wbvuato+ehruaAp+OAgeW3peWFt+iwg+eUqOS4juS9k+mqjOe7tOW6puOAggoKIyMg5L2V5pe26Kem5Y+RCgrnlKjmiLfopoHlr7nlrqLmnI0v6K+t6Z+z5py65Zmo5Lq65YGa5oq95qC36LSo5qOA5oiW5LiK57q/5YmN5Zue5b2S5rWL6K+V5pe25L2/55So44CCCgojIyDmqKHlnovot6/nlLEKCi0g6aaW6YCJ77yaW3NjcmliZV92M10oaHR0cHM6Ly94aWFueXUxMTAuZ2l0aHViLmlvL3RyeWFsbGFwaS1odWIvbW9kZWxzL3NjcmliZV92My5odG1sKeOAgVtnZW1pbmktaGVsaXVtXShodHRwczovL3hpYW55dTExMC5naXRodWIuaW8vdHJ5YWxsYXBpLWh1Yi9tb2RlbHMvZ2VtaW5pLWhlbGl1bS5odG1sKQotIEJhc2UgVVJM77yaYGh0dHBzOi8vdHJ5YWxsYXBpLmNvbS92MWDvvIjlm73lhoXoioLngrkgYGh0dHBzOi8vYXBpLnRyeWFsbGFwaS5jb20vdjFg77yJCi0g6K6h6LS55Y+j5b6E77ya5a6e6ZmF5omj6LS5ID0gYHVuaXRfcHJpY2VgIMOXIOS7pOeJjOWIhue7hOWAjeeOh++8jOivpuingeWQhOaooeWei+Wunua1i+S4k+mhte+8m+mfs+mikS/lrp7ml7bnsbvmqKHlnovlpJrkvb/nlKjkuJPnlKjnq6/ngrnvvIhUZXh0IHRvIHNwZWVjaCAvIFNwZWVjaCB0byB0ZXh0IC8gcmVhbHRpbWUgLyBBc3luYyBzcGVlY2jvvInvvIwqKuiwg+eUqOWJjeWKoeW/heaguOWvueaooeWei+S4k+mhteWIl+WHuueahOaUr+aMgeerr+eCuSoq77yM5LiN6KaB6buY6K6k5aWX55SoIGAvdjEvY2hhdC9jb21wbGV0aW9uc2DjgIIKCiMjIOW3peS9nOa1gQoKMS4g5p6E5bu65rWL6K+V6ZuG77ya5q2j5bi444CB5Y+j6Z+z44CB6IOM5pmv5Zmq5aOw44CB5omT5pat44CB6LaF5pe244CB5ouS562U562J5Zy65pmvCjIuIOeUqCBgc2NyaWJlX3YzYCDnu5/kuIDovazlhpnvvIzlho3mjIkgcnVicmljIOmAkOmhueaJk+WIhu+8iOaEj+WbvuOAgeanveS9jeOAgeW3peWFt+OAgeivreawlOOAgeWQiOinhO+8iQozLiDnlKggYGdlbWluaS1oZWxpdW1gIOaxh+aAu+Wksei0peahiOS+i+S4juWbnuW9kuS8mOWFiOe6p++8jOi+k+WHuuWPr+WkjeeOsOeahOivhOa1i+ihqAo0LiDmr4/mrKHmlLnmj5DnpLror43lkI7ph43ot5HlkIzkuIDmtYvor5Xpm4bvvIzlr7nmr5TpgJrov4fnjoflj5jljJYKCiMjIOmqjOaUtua4heWNlQoKLSBbIF0g5rWL6K+V6ZuG6KaG55uWIOKJpTYg57G76L6555WM5Zy65pmvCi0gWyBdIOivhOWIhuacieaYjuehriBydWJyaWMg5LiO6K+B5o2uCi0gWyBdIOi+k+WHuuWksei0peagt+acrOS4juWbnuW9kua4heWNlQoKIyMg6L6555WM5LiO5ZCI6KeECgotIOWFrOW8gOamnOWNleWIhuaVsOS4jeetieS6juS4muWKoemAmui/h+eOh++8jOW/hemhu+S7peiHquacieecn+WunuivreaWmeS4uuWHhgotIOS6uuW3peWkjeaguOmrmOmjjumZqeWksei0peagt+acrAoKIyMg56S65L6L5oyH5LukCgpgYGB0ZXh0CuS4uuacuuelqOaUueetvuivremfs+WKqeaJi+iuvuiuoSAzMCDmnaHlm57lvZLmtYvor5XnlKjkvovkuI7miZPliIbooajjgIIKYGBgCg==
+---
+name: voice-qa-evaluation
+description: 语音 Agent 质检与评分：转写、意图正确性、工具调用与体验维度。
+---
+
+# voice-qa-evaluation
+
+> 语音 Agent 质检与评分：转写、意图正确性、工具调用与体验维度。
+
+## 何时触发
+
+用户要对客服/语音机器人做抽样质检或上线前回归测试时使用。
+
+## 模型路由
+
+- 首选：[scribe_v3](https://xianyu110.github.io/tryallapi-hub/models/scribe_v3.html)、[gemini-helium](https://xianyu110.github.io/tryallapi-hub/models/gemini-helium.html)
+- Base URL：`https://tryallapi.com/v1`（国内节点 `https://api.tryallapi.com/v1`）
+- 计费口径：实际扣费 = `unit_price` × 令牌分组倍率，详见各模型实测专页；音频/实时类模型多使用专用端点（Text to speech / Speech to text / realtime / Async speech），**调用前务必核对模型专页列出的支持端点**，不要默认套用 `/v1/chat/completions`。
+
+## 工作流
+
+1. 构建测试集：正常、口音、背景噪声、打断、超时、拒答等场景
+2. 用 `scribe_v3` 统一转写，再按 rubric 逐项打分（意图、槽位、工具、语气、合规）
+3. 用 `gemini-helium` 汇总失败案例与回归优先级，输出可复现的评测表
+4. 每次改提示词后重跑同一测试集，对比通过率变化
+
+## 验收清单
+
+- [ ] 测试集覆盖 ≥6 类边界场景
+- [ ] 评分有明确 rubric 与证据
+- [ ] 输出失败样本与回归清单
+
+## 边界与合规
+
+- 公开榜单分数不等于业务通过率，必须以自有真实语料为准
+- 人工复核高风险失败样本
+
+## 示例指令
+
+```text
+为机票改签语音助手设计 30 条回归测试用例与打分表。
+```

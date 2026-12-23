@@ -1,1 +1,42 @@
-LS0tCm5hbWU6IHR0cy1iYXRjaC1wcm9kdWN0aW9uCmRlc2NyaXB0aW9uOiDmibnph48gVFRTIOeUn+S6p++8muWIhueJh+OAgeW5tuWPkeOAgeaWreeCuee7rei3keOAgei0ueeUqOS4iumZkOS4juWtl+W5leWvuem9kOOAggotLS0KCiMgdHRzLWJhdGNoLXByb2R1Y3Rpb24KCj4g5om56YePIFRUUyDnlJ/kuqfvvJrliIbniYfjgIHlubblj5HjgIHmlq3ngrnnu63ot5HjgIHotLnnlKjkuIrpmZDkuI7lrZfluZXlr7npvZDjgIIKCiMjIOS9leaXtuinpuWPkQoK55So5oi36KaB5oqK5aSn6YeP5paH5pys77yI6K++56iL44CB5pyJ5aOw5Lmm44CB55+t6KeG6aKR5Y+j5pKt77yJ5om56YeP6L2s5oiQ6K+t6Z+z5pe25L2/55So44CCCgojIyDmqKHlnovot6/nlLEKCi0g6aaW6YCJ77yaW2VsZXZlbl9mbGFzaF92Ml81XShodHRwczovL3hpYW55dTExMC5naXRodWIuaW8vdHJ5YWxsYXBpLWh1Yi9tb2RlbHMvZWxldmVuX2ZsYXNoX3YyXzUuaHRtbCnjgIFbZ2VtaW5pLTMuOC1mbGFzaC10dHNdKGh0dHBzOi8veGlhbnl1MTEwLmdpdGh1Yi5pby90cnlhbGxhcGktaHViL21vZGVscy9nZW1pbmktMy44LWZsYXNoLXR0cy5odG1sKQotIEJhc2UgVVJM77yaYGh0dHBzOi8vdHJ5YWxsYXBpLmNvbS92MWDvvIjlm73lhoXoioLngrkgYGh0dHBzOi8vYXBpLnRyeWFsbGFwaS5jb20vdjFg77yJCi0g6K6h6LS55Y+j5b6E77ya5a6e6ZmF5omj6LS5ID0gYHVuaXRfcHJpY2VgIMOXIOS7pOeJjOWIhue7hOWAjeeOh++8jOivpuingeWQhOaooeWei+Wunua1i+S4k+mhte+8m+mfs+mikS/lrp7ml7bnsbvmqKHlnovlpJrkvb/nlKjkuJPnlKjnq6/ngrnvvIhUZXh0IHRvIHNwZWVjaCAvIFNwZWVjaCB0byB0ZXh0IC8gcmVhbHRpbWUgLyBBc3luYyBzcGVlY2jvvInvvIwqKuiwg+eUqOWJjeWKoeW/heaguOWvueaooeWei+S4k+mhteWIl+WHuueahOaUr+aMgeerr+eCuSoq77yM5LiN6KaB6buY6K6k5aWX55SoIGAvdjEvY2hhdC9jb21wbGV0aW9uc2DjgIIKCiMjIOW3peS9nOa1gQoKMS4g5oyJ5qCH54K55LiO5pyA5aSn54mH5q616ZW/5bqm5YiH5YiG5paH5pys77yM55Sf5oiQ5bim5bqP5Y+355qE5Lu75Yqh5riF5Y2VCjIuIOagueaNruaIkOacrC/lu7bov5/lnKggYGVsZXZlbl9mbGFzaF92Ml81YOOAgWBlbGV2ZW5fdjRfdHVyYm9g44CBYGdlbWluaS0zLjgtZmxhc2gtdHRzYCDpl7Tot6/nlLEKMy4g5bm25Y+R5o+Q5Lqk5bm25YaZ5pat54K55paH5Lu277yI5bey5a6M5oiQ54mH5q61IElE77yJ77yM6K6+572u6LCD55So5qyh5pWw5LiO6aKE566X5LiK6ZmQCjQuIOaLvOaOpemfs+mikeW5tui+k+WHuiBTUlQvVlRUIOWtl+W5leS4juaXtumVv+agoemqjOaKpeWRigoKIyMg6aqM5pS25riF5Y2VCgotIFsgXSDmnInku7vliqHmuIXljZXkuI7mlq3ngrnnu63ot5EKLSBbIF0g5pyJ6aKE566X5LiK6ZmQ5LiO5aSx6LSl6YeN6K+VCi0gWyBdIOWtl+W5leS4jumfs+mikeaXtumVv+S4gOiHtAoKIyMg6L6555WM5LiO5ZCI6KeECgotIOaJuemHj+S7u+WKoeWFiOi3kSAzIOadoeagt+acrOivleWQrOWGjeaUvumHjwotIOazqOaEj+mfs+mikeexu+aooeWei+S4k+eUqOerr+eCueS4juW8guatpeS7u+WKoei9ruivou+8jOWPguingeWQhOaooeWei+Wunua1i+S4k+mhtQoKIyMg56S65L6L5oyH5LukCgpgYGB0ZXh0CuaKiiAxMjAg5q616K++56iL5paH5qGI5om56YeP55Sf5oiQ6YWN6Z+z77yM5Y2V5q615LiN6LaF6L+HIDYwIOenku+8jOacgOWkmiAxMzAg5qyh6LCD55So77yM5aSx6LSl6Ieq5Yqo57ut6LeR44CCCmBgYAo=
+---
+name: tts-batch-production
+description: 批量 TTS 生产：分片、并发、断点续跑、费用上限与字幕对齐。
+---
+
+# tts-batch-production
+
+> 批量 TTS 生产：分片、并发、断点续跑、费用上限与字幕对齐。
+
+## 何时触发
+
+用户要把大量文本（课程、有声书、短视频口播）批量转成语音时使用。
+
+## 模型路由
+
+- 首选：[eleven_flash_v2_5](https://xianyu110.github.io/tryallapi-hub/models/eleven_flash_v2_5.html)、[gemini-3.8-flash-tts](https://xianyu110.github.io/tryallapi-hub/models/gemini-3.8-flash-tts.html)
+- Base URL：`https://tryallapi.com/v1`（国内节点 `https://api.tryallapi.com/v1`）
+- 计费口径：实际扣费 = `unit_price` × 令牌分组倍率，详见各模型实测专页；音频/实时类模型多使用专用端点（Text to speech / Speech to text / realtime / Async speech），**调用前务必核对模型专页列出的支持端点**，不要默认套用 `/v1/chat/completions`。
+
+## 工作流
+
+1. 按标点与最大片段长度切分文本，生成带序号的任务清单
+2. 根据成本/延迟在 `eleven_flash_v2_5`、`eleven_v4_turbo`、`gemini-3.8-flash-tts` 间路由
+3. 并发提交并写断点文件（已完成片段 ID），设置调用次数与预算上限
+4. 拼接音频并输出 SRT/VTT 字幕与时长校验报告
+
+## 验收清单
+
+- [ ] 有任务清单与断点续跑
+- [ ] 有预算上限与失败重试
+- [ ] 字幕与音频时长一致
+
+## 边界与合规
+
+- 批量任务先跑 3 条样本试听再放量
+- 注意音频类模型专用端点与异步任务轮询，参见各模型实测专页
+
+## 示例指令
+
+```text
+把 120 段课程文案批量生成配音，单段不超过 60 秒，最多 130 次调用，失败自动续跑。
+```

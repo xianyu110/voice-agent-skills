@@ -1,1 +1,42 @@
-LS0tCm5hbWU6IHZvaWNlLWF2YXRhci1saXBzeW5jCmRlc2NyaXB0aW9uOiDmlbDlrZfkurrlj6Pmkq3kuI7lj6PlnovlkIzmraXvvJrlhYjlh7ror63pn7Plho3pqbHliqjop4bpopHvvIzkv53nlZnlrZfluZXkuI7liIbplZzjgIIKLS0tCgojIHZvaWNlLWF2YXRhci1saXBzeW5jCgo+IOaVsOWtl+S6uuWPo+aSreS4juWPo+Wei+WQjOatpe+8muWFiOWHuuivremfs+WGjempseWKqOinhumike+8jOS/neeVmeWtl+W5leS4juWIhumVnOOAggoKIyMg5L2V5pe26Kem5Y+RCgrnlKjmiLfopoHlgZrmlbDlrZfkurrorrLop6PjgIHluKbotKflj6Pmkq3miJbor77nqIvop4bpopHml7bkvb/nlKjjgIIKCiMjIOaooeWei+i3r+eUsQoKLSDpppbpgInvvJpbZWxldmVuX3Y0X3R1cmJvXShodHRwczovL3hpYW55dTExMC5naXRodWIuaW8vdHJ5YWxsYXBpLWh1Yi9tb2RlbHMvZWxldmVuX3Y0X3R1cmJvLmh0bWwp44CBW2hhcHB5d2FuXShodHRwczovL3hpYW55dTExMC5naXRodWIuaW8vdHJ5YWxsYXBpLWh1Yi9tb2RlbHMvaGFwcHl3YW4uaHRtbCkKLSBCYXNlIFVSTO+8mmBodHRwczovL3RyeWFsbGFwaS5jb20vdjFg77yI5Zu95YaF6IqC54K5IGBodHRwczovL2FwaS50cnlhbGxhcGkuY29tL3YxYO+8iQotIOiuoei0ueWPo+W+hO+8muWunumZheaJo+i0uSA9IGB1bml0X3ByaWNlYCDDlyDku6TniYzliIbnu4TlgI3njofvvIzor6bop4HlkITmqKHlnovlrp7mtYvkuJPpobXvvJvpn7PpopEv5a6e5pe257G75qih5Z6L5aSa5L2/55So5LiT55So56uv54K577yIVGV4dCB0byBzcGVlY2ggLyBTcGVlY2ggdG8gdGV4dCAvIHJlYWx0aW1lIC8gQXN5bmMgc3BlZWNo77yJ77yMKirosIPnlKjliY3liqHlv4XmoLjlr7nmqKHlnovkuJPpobXliJflh7rnmoTmlK/mjIHnq6/ngrkqKu+8jOS4jeimgem7mOiupOWll+eUqCBgL3YxL2NoYXQvY29tcGxldGlvbnNg44CCCgojIyDlt6XkvZzmtYEKCjEuIOWFiOWumueov+aWh+ahiOW5tueUn+aIkOmFjemfs++8iFRUUyDmiJbnnJ/kurrlvZXpn7PvvInvvIzplIHlrprmnIDnu4jml7bplb8KMi4g5oyJ6K+t5Y+l5oqK6Z+z6aKR5LiO6ZWc5aS0L+Wtl+W5leWvuem9kO+8jOi+k+WHuuWIhumVnOihqO+8iOaXtumXtOeggSB8IOeUu+mdoiB8IOWPo+aSrSB8IOWtl+W5le+8iQozLiDop4bpopHkvqflj6/nlKggYGhhcHB5d2FuYCDmiJYgYGRvdWJhby1zZWVkYW5jZS0yLTYtMjYxMjE1YCDnlJ/miJDntKDmnZDvvIzlho3kuI7lj6Pmkq3lkIjmiJAKNC4g5oq95qOA5Y+j5Z6L44CB5a2X5bmV5LiO6Z+z55S75ZCM5q2l77yM5a+85Ye65bmz5Y+w6KeE5qC8CgojIyDpqozmlLbmuIXljZUKCi0gWyBdIOmfs+mikeWFiOS6juinhumikeWumueovwotIFsgXSDliIbplZzooajlkKvml7bpl7TnoIEKLSBbIF0g6Z+z55S75ZCM5q2l5oq95qOA6YCa6L+HCgojIyDovrnnlYzkuI7lkIjop4QKCi0g6KeG6aKR5qih5Z6L5Li65byC5q2l5Lu75Yqh77yM6ZyA5YWI5o+Q5Lqk5YaN6L2u6K+i54q25oCBCi0g5pWw5a2X5Lq65b2i6LGh5LiO5aOw6Z+z6ZyA5pyJ6IKW5YOP5p2DL+WjsOmfs+adg+aOiOadgwoKIyMg56S65L6L5oyH5LukCgpgYGB0ZXh0CuS4uiA2MCDnp5LmlrDlk4HorrLop6PnlJ/miJDphY3pn7PjgIHliIbplZzooajkuI7lj6PlnovlkIzmraXlr7zlh7rmuIXljZXjgIIKYGBgCg==
+---
+name: voice-avatar-lipsync
+description: 数字人口播与口型同步：先出语音再驱动视频，保留字幕与分镜。
+---
+
+# voice-avatar-lipsync
+
+> 数字人口播与口型同步：先出语音再驱动视频，保留字幕与分镜。
+
+## 何时触发
+
+用户要做数字人讲解、带货口播或课程视频时使用。
+
+## 模型路由
+
+- 首选：[eleven_v4_turbo](https://xianyu110.github.io/tryallapi-hub/models/eleven_v4_turbo.html)、[happywan](https://xianyu110.github.io/tryallapi-hub/models/happywan.html)
+- Base URL：`https://tryallapi.com/v1`（国内节点 `https://api.tryallapi.com/v1`）
+- 计费口径：实际扣费 = `unit_price` × 令牌分组倍率，详见各模型实测专页；音频/实时类模型多使用专用端点（Text to speech / Speech to text / realtime / Async speech），**调用前务必核对模型专页列出的支持端点**，不要默认套用 `/v1/chat/completions`。
+
+## 工作流
+
+1. 先定稿文案并生成配音（TTS 或真人录音），锁定最终时长
+2. 按语句把音频与镜头/字幕对齐，输出分镜表（时间码 | 画面 | 口播 | 字幕）
+3. 视频侧可用 `happywan` 或 `doubao-seedance-2-6-261215` 生成素材，再与口播合成
+4. 抽检口型、字幕与音画同步，导出平台规格
+
+## 验收清单
+
+- [ ] 音频先于视频定稿
+- [ ] 分镜表含时间码
+- [ ] 音画同步抽检通过
+
+## 边界与合规
+
+- 视频模型为异步任务，需先提交再轮询状态
+- 数字人形象与声音需有肖像权/声音权授权
+
+## 示例指令
+
+```text
+为 60 秒新品讲解生成配音、分镜表与口型同步导出清单。
+```

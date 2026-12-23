@@ -1,1 +1,42 @@
-LS0tCm5hbWU6IHJlYWx0aW1lLXRvb2wtY2FsbGluZwpkZXNjcmlwdGlvbjog5a6e5pe26K+t6Z+z5Lit55qE5bel5YW36LCD55So5LiO54q25oCB5py677ya6L656K+06L655p+l44CB5byC5q2l5bel5YW35LiO57uT5p6c5pKt5oql44CCCi0tLQoKIyByZWFsdGltZS10b29sLWNhbGxpbmcKCj4g5a6e5pe26K+t6Z+z5Lit55qE5bel5YW36LCD55So5LiO54q25oCB5py677ya6L656K+06L655p+l44CB5byC5q2l5bel5YW35LiO57uT5p6c5pKt5oql44CCCgojIyDkvZXml7bop6blj5EKCueUqOaIt+imgeWcqOivremfs+WvueivneS4reafpeiuouWNleOAgeafpeW6k+WtmOOAgeiwg+aXpeWOhuaIluS4i+WNleaXtuS9v+eUqOOAggoKIyMg5qih5Z6L6Lev55SxCgotIOmmlumAie+8mltxd2VuMy44LW9tbmktZmxhc2gtcmVhbHRpbWVdKGh0dHBzOi8veGlhbnl1MTEwLmdpdGh1Yi5pby90cnlhbGxhcGktaHViL21vZGVscy9xd2VuMy44LW9tbmktZmxhc2gtcmVhbHRpbWUuaHRtbCnjgIFbZ2VtaW5pLWhlbGl1bV0oaHR0cHM6Ly94aWFueXUxMTAuZ2l0aHViLmlvL3RyeWFsbGFwaS1odWIvbW9kZWxzL2dlbWluaS1oZWxpdW0uaHRtbCkKLSBCYXNlIFVSTO+8mmBodHRwczovL3RyeWFsbGFwaS5jb20vdjFg77yI5Zu95YaF6IqC54K5IGBodHRwczovL2FwaS50cnlhbGxhcGkuY29tL3YxYO+8iQotIOiuoei0ueWPo+W+hO+8muWunumZheaJo+i0uSA9IGB1bml0X3ByaWNlYCDDlyDku6TniYzliIbnu4TlgI3njofvvIzor6bop4HlkITmqKHlnovlrp7mtYvkuJPpobXvvJvpn7PpopEv5a6e5pe257G75qih5Z6L5aSa5L2/55So5LiT55So56uv54K577yIVGV4dCB0byBzcGVlY2ggLyBTcGVlY2ggdG8gdGV4dCAvIHJlYWx0aW1lIC8gQXN5bmMgc3BlZWNo77yJ77yMKirosIPnlKjliY3liqHlv4XmoLjlr7nmqKHlnovkuJPpobXliJflh7rnmoTmlK/mjIHnq6/ngrkqKu+8jOS4jeimgem7mOiupOWll+eUqCBgL3YxL2NoYXQvY29tcGxldGlvbnNg44CCCgojIyDlt6XkvZzmtYEKCjEuIOWIl+WHuuW3peWFt+eZveWQjeWNleOAgeWPguaVsCBTY2hlbWEg5LiO5bmC562J6ZSu77yM56aB5q2i5qih5Z6L6Ieq55Sx5ou85o6l5o6l5Y+jCjIuIOWMuuWIhuOAjOeri+WNs+aSreaKpeOAjeS4juOAjOWQjuWPsOW8guatpeOAjeW3peWFt++8jOiuvuiuoeetieW+heivneacr+S4jui/m+W6puaPkOekugozLiDnlKggYHF3ZW4zLjgtb21uaS1mbGFzaC1yZWFsdGltZWAg5YGa5a6e5pe25a+56K+d57yW5o6S77yMYGdlbWluaS1oZWxpdW1gIOWBmuWkjeadguW3peWFt+inhOWIkgo0LiDmr4/mrKHlt6XlhbfosIPnlKjorrDlvZXlhaXlj4LkuI7lm57miafvvIzkvr/kuo7lpLHotKXph43mlL4KCiMjIOmqjOaUtua4heWNlQoKLSBbIF0g5bel5YW3IFNjaGVtYSDkuI7nmb3lkI3ljZXmmI7noa4KLSBbIF0g562J5b6FL+Wksei0peacieivneacrwotIFsgXSDosIPnlKjml6Xlv5flj6/ph43mlL4KCiMjIOi+ueeVjOS4juWQiOinhAoKLSDlhpnmk43kvZzlv4XpobvkuozmrKHnoa7orqTlubbmoKHpqozluYLnrYnplK4KLSDlt6XlhbfotoXml7bkuI3og73pnZnpu5jph43or5XpgKDmiJDph43lpI3kuIvljZUKCiMjIOekuuS+i+aMh+S7pAoKYGBgdGV4dArorr7orqHkuIDkuKror63pn7PorqLppJDliqnmiYvnmoTlt6XlhbfmuIXljZXkuI7jgIzmn6XlupPlrZjihpLnoa7orqTihpLkuIvljZXjgI3nirbmgIHmnLrjgIIKYGBgCg==
+---
+name: realtime-tool-calling
+description: 实时语音中的工具调用与状态机：边说边查、异步工具与结果播报。
+---
+
+# realtime-tool-calling
+
+> 实时语音中的工具调用与状态机：边说边查、异步工具与结果播报。
+
+## 何时触发
+
+用户要在语音对话中查订单、查库存、调日历或下单时使用。
+
+## 模型路由
+
+- 首选：[qwen3.8-omni-flash-realtime](https://xianyu110.github.io/tryallapi-hub/models/qwen3.8-omni-flash-realtime.html)、[gemini-helium](https://xianyu110.github.io/tryallapi-hub/models/gemini-helium.html)
+- Base URL：`https://tryallapi.com/v1`（国内节点 `https://api.tryallapi.com/v1`）
+- 计费口径：实际扣费 = `unit_price` × 令牌分组倍率，详见各模型实测专页；音频/实时类模型多使用专用端点（Text to speech / Speech to text / realtime / Async speech），**调用前务必核对模型专页列出的支持端点**，不要默认套用 `/v1/chat/completions`。
+
+## 工作流
+
+1. 列出工具白名单、参数 Schema 与幂等键，禁止模型自由拼接接口
+2. 区分「立即播报」与「后台异步」工具，设计等待话术与进度提示
+3. 用 `qwen3.8-omni-flash-realtime` 做实时对话编排，`gemini-helium` 做复杂工具规划
+4. 每次工具调用记录入参与回执，便于失败重放
+
+## 验收清单
+
+- [ ] 工具 Schema 与白名单明确
+- [ ] 等待/失败有话术
+- [ ] 调用日志可重放
+
+## 边界与合规
+
+- 写操作必须二次确认并校验幂等键
+- 工具超时不能静默重试造成重复下单
+
+## 示例指令
+
+```text
+设计一个语音订餐助手的工具清单与「查库存→确认→下单」状态机。
+```

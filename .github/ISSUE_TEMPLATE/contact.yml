@@ -1,1 +1,30 @@
-bmFtZTog6IGU57O75LiO5Y+N6aaICmRlc2NyaXB0aW9uOiDlr7nmnKzku5PlupPlhoXlrrnjgIHmqKHlnovpk77mjqXmiJbnpLrkvovmnInnlpHpl67ml7bkvb/nlKjvvIjml6DpnIDpgq7nrrHvvIkKdGl0bGU6ICJb5Y+N6aaIXSAiCmxhYmVsczogW3F1ZXN0aW9uXQpib2R5OgogIC0gdHlwZTogZHJvcGRvd24KICAgIGlkOiB0b3BpYwogICAgYXR0cmlidXRlczoKICAgICAgbGFiZWw6IOWPjemmiOexu+WeiwogICAgICBvcHRpb25zOgogICAgICAgIC0g5qih5Z6L6ZO+5o6l5oiW5Lu35qC85pyJ6K+vCiAgICAgICAgLSDnpLrkvovov5DooYzmiqXplJkKICAgICAgICAtIOWGheWuueW7uuiuriAvIOihpeWFheahiOS+iwogICAgICAgIC0g5YW25LuWCiAgICB2YWxpZGF0aW9uczoKICAgICAgcmVxdWlyZWQ6IHRydWUKICAtIHR5cGU6IHRleHRhcmVhCiAgICBpZDogZGV0YWlsCiAgICBhdHRyaWJ1dGVzOgogICAgICBsYWJlbDog6K+m57uG6K+05piOCiAgICAgIGRlc2NyaXB0aW9uOiDor7fpmYTkuIrku5PlupPlkI3jgIHmqKHlnosgSUTjgIHlpI3njrDmraXpqqTmiJbmnaXmupDpk77mjqUKICAgIHZhbGlkYXRpb25zOgogICAgICByZXF1aXJlZDogdHJ1ZQogIC0gdHlwZTogY2hlY2tib3hlcwogICAgaWQ6IHByaXZhY3kKICAgIGF0dHJpYnV0ZXM6CiAgICAgIGxhYmVsOiDpmpDnp4Hnoa7orqQKICAgICAgb3B0aW9uczoKICAgICAgICAtIGxhYmVsOiDmiJHnoa7orqTkuI3lnKjmraTmj5DkuqTnnJ/lrp4gQVBJIEtleSDmiJbmlY/mhJ/lkIjlkIzlhoXlrrkKICAgICAgICAgIHJlcXVpcmVkOiB0cnVlCg==
+name: 联系与反馈
+description: 对本仓库内容、模型链接或示例有疑问时使用（无需邮箱）
+title: "[反馈] "
+labels: [question]
+body:
+  - type: dropdown
+    id: topic
+    attributes:
+      label: 反馈类型
+      options:
+        - 模型链接或价格有误
+        - 示例运行报错
+        - 内容建议 / 补充案例
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: 详细说明
+      description: 请附上仓库名、模型 ID、复现步骤或来源链接
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: 隐私确认
+      options:
+        - label: 我确认不在此提交真实 API Key 或敏感合同内容
+          required: true

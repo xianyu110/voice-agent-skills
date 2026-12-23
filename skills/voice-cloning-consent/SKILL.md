@@ -1,1 +1,42 @@
-LS0tCm5hbWU6IHZvaWNlLWNsb25pbmctY29uc2VudApkZXNjcmlwdGlvbjog6Z+z6Imy6K6+6K6h5LiO5YWL6ZqG55qE5o6I5p2D5rWB56iL44CB5aOw6Z+z5o6I5p2D5Lmm6KaB54K55LiO5ZCI6KeE5qOA5p+l44CCCi0tLQoKIyB2b2ljZS1jbG9uaW5nLWNvbnNlbnQKCj4g6Z+z6Imy6K6+6K6h5LiO5YWL6ZqG55qE5o6I5p2D5rWB56iL44CB5aOw6Z+z5o6I5p2D5Lmm6KaB54K55LiO5ZCI6KeE5qOA5p+l44CCCgojIyDkvZXml7bop6blj5EKCueUqOaIt+imgeWumuWItuWTgeeJjOmfs+iJsuOAgeWFi+mahuecn+S6uuWjsOmfs+aIluaJuemHj+eUn+aIkOinkuiJsumfs+iJsuaXtuS9v+eUqOOAggoKIyMg5qih5Z6L6Lev55SxCgotIOmmlumAie+8mltNaW5pTWF4LVZvaWNlLURlc2lnbl0oaHR0cHM6Ly94aWFueXUxMTAuZ2l0aHViLmlvL3RyeWFsbGFwaS1odWIvbW9kZWxzL01pbmlNYXgtVm9pY2UtRGVzaWduLmh0bWwp44CBW3NwZWVjaC0yLjgtaGRdKGh0dHBzOi8veGlhbnl1MTEwLmdpdGh1Yi5pby90cnlhbGxhcGktaHViL21vZGVscy9zcGVlY2gtMi44LWhkLmh0bWwpCi0gQmFzZSBVUkzvvJpgaHR0cHM6Ly90cnlhbGxhcGkuY29tL3YxYO+8iOWbveWGheiKgueCuSBgaHR0cHM6Ly9hcGkudHJ5YWxsYXBpLmNvbS92MWDvvIkKLSDorqHotLnlj6PlvoTvvJrlrp7pmYXmiaPotLkgPSBgdW5pdF9wcmljZWAgw5cg5Luk54mM5YiG57uE5YCN546H77yM6K+m6KeB5ZCE5qih5Z6L5a6e5rWL5LiT6aG177yb6Z+z6aKRL+WunuaXtuexu+aooeWei+WkmuS9v+eUqOS4k+eUqOerr+eCue+8iFRleHQgdG8gc3BlZWNoIC8gU3BlZWNoIHRvIHRleHQgLyByZWFsdGltZSAvIEFzeW5jIHNwZWVjaO+8ie+8jCoq6LCD55So5YmN5Yqh5b+F5qC45a+55qih5Z6L5LiT6aG15YiX5Ye655qE5pSv5oyB56uv54K5KirvvIzkuI3opoHpu5jorqTlpZfnlKggYC92MS9jaGF0L2NvbXBsZXRpb25zYOOAggoKIyMg5bel5L2c5rWBCgoxLiDnoa7orqTlo7Dpn7PmnaXmupDmmK/lkKbmnKzkurrmjojmnYPvvIzorrDlvZXmjojmnYPojIPlm7TjgIHnlKjpgJTkuI7mnInmlYjmnJ8KMi4g55SoIGBNaW5pTWF4LVZvaWNlLURlc2lnbmAg6K6+6K6h5Y6f5Yib5ZOB54mM6Z+z6Imy77yM6YG/5YWN55u05o6l5qih5Lu/54m55a6a55yf5Lq6CjMuIOeUqCBgc3BlZWNoLTIuOC1oZGAg5YGa5bCP5qC35pys6K+V5ZCs77yM6K6w5b2V6Z+z6ImyIElE44CB5Y+C5pWw5LiO54mI5pys5Y+3CjQuIOS6p+WHuuaOiOadg+eVmeeXlea4heWNleS4juS4i+aeti/lgZznlKjmtYHnqIsKCiMjIOmqjOaUtua4heWNlQoKLSBbIF0g5pyJ5o6I5p2D6IyD5Zu05LiO5pyJ5pWI5pyf6K6w5b2VCi0gWyBdIOmfs+iJsuWPguaVsOS4jueJiOacrOWPt+W3suW9kuahowotIFsgXSDmnInlgZznlKjkuI7liKDpmaTmtYHnqIsKCiMjIOi+ueeVjOS4juWQiOinhAoKLSDnpoHmraLmnKrnu4/mjojmnYPlhYvpmobku5bkurrlo7Dpn7PnlKjkuo7okKXplIDjgIHor4jpqpfmiJbor6/lr7zmgKflhoXlrrkKLSDnlJ/miJDlhoXlrrnpnIDmjInlubPlj7DopoHmsYLmoIfms6ggQUkg5ZCI5oiQCgojIyDnpLrkvovmjIfku6QKCmBgYHRleHQK5Li65pKt5a6i6K6+6K6hIDMg5Liq5Y6f5Yib5ZOB54mM6Z+z6Imy77yM5bm25YiX5Ye65aOw6Z+z5o6I5p2D5Lmm5b+F6aG75YyF5ZCr55qE5p2h5qy+44CCCmBgYAo=
+---
+name: voice-cloning-consent
+description: 音色设计与克隆的授权流程、声音授权书要点与合规检查。
+---
+
+# voice-cloning-consent
+
+> 音色设计与克隆的授权流程、声音授权书要点与合规检查。
+
+## 何时触发
+
+用户要定制品牌音色、克隆真人声音或批量生成角色音色时使用。
+
+## 模型路由
+
+- 首选：[MiniMax-Voice-Design](https://xianyu110.github.io/tryallapi-hub/models/MiniMax-Voice-Design.html)、[speech-2.8-hd](https://xianyu110.github.io/tryallapi-hub/models/speech-2.8-hd.html)
+- Base URL：`https://tryallapi.com/v1`（国内节点 `https://api.tryallapi.com/v1`）
+- 计费口径：实际扣费 = `unit_price` × 令牌分组倍率，详见各模型实测专页；音频/实时类模型多使用专用端点（Text to speech / Speech to text / realtime / Async speech），**调用前务必核对模型专页列出的支持端点**，不要默认套用 `/v1/chat/completions`。
+
+## 工作流
+
+1. 确认声音来源是否本人授权，记录授权范围、用途与有效期
+2. 用 `MiniMax-Voice-Design` 设计原创品牌音色，避免直接模仿特定真人
+3. 用 `speech-2.8-hd` 做小样本试听，记录音色 ID、参数与版本号
+4. 产出授权留痕清单与下架/停用流程
+
+## 验收清单
+
+- [ ] 有授权范围与有效期记录
+- [ ] 音色参数与版本号已归档
+- [ ] 有停用与删除流程
+
+## 边界与合规
+
+- 禁止未经授权克隆他人声音用于营销、诈骗或误导性内容
+- 生成内容需按平台要求标注 AI 合成
+
+## 示例指令
+
+```text
+为播客设计 3 个原创品牌音色，并列出声音授权书必须包含的条款。
+```

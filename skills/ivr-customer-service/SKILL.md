@@ -1,1 +1,42 @@
-LS0tCm5hbWU6IGl2ci1jdXN0b21lci1zZXJ2aWNlCmRlc2NyaXB0aW9uOiDmkK3lu7rku7vliqHlnovnlLXor53lrqLmnI0gSVZS77ya5oSP5Zu+6K+G5Yir44CB6YCA5qy+L+aUueetvumXreeOr+OAgeS6uuW3pei9rOaOpeS4juWkmuivreiogOaJv+aOpeOAggotLS0KCiMgaXZyLWN1c3RvbWVyLXNlcnZpY2UKCj4g5pCt5bu65Lu75Yqh5Z6L55S16K+d5a6i5pyNIElWUu+8muaEj+WbvuivhuWIq+OAgemAgOasvi/mlLnnrb7pl63njq/jgIHkurrlt6XovazmjqXkuI7lpJror63oqIDmib/mjqXjgIIKCiMjIOS9leaXtuinpuWPkQoK55So5oi36KaB5YGa55S16K+d5Yqp5omL44CB5pm66IO95a6i5pyN44CB5ZG85Y+r5Lit5b+D5pS56YCg5pe25L2/55So44CCCgojIyDmqKHlnovot6/nlLEKCi0g6aaW6YCJ77yaW2dlbWluaS1oZWxpdW1dKGh0dHBzOi8veGlhbnl1MTEwLmdpdGh1Yi5pby90cnlhbGxhcGktaHViL21vZGVscy9nZW1pbmktaGVsaXVtLmh0bWwp44CBW2VsZXZlbl92NF90dXJib10oaHR0cHM6Ly94aWFueXUxMTAuZ2l0aHViLmlvL3RyeWFsbGFwaS1odWIvbW9kZWxzL2VsZXZlbl92NF90dXJiby5odG1sKQotIEJhc2UgVVJM77yaYGh0dHBzOi8vdHJ5YWxsYXBpLmNvbS92MWDvvIjlm73lhoXoioLngrkgYGh0dHBzOi8vYXBpLnRyeWFsbGFwaS5jb20vdjFg77yJCi0g6K6h6LS55Y+j5b6E77ya5a6e6ZmF5omj6LS5ID0gYHVuaXRfcHJpY2VgIMOXIOS7pOeJjOWIhue7hOWAjeeOh++8jOivpuingeWQhOaooeWei+Wunua1i+S4k+mhte+8m+mfs+mikS/lrp7ml7bnsbvmqKHlnovlpJrkvb/nlKjkuJPnlKjnq6/ngrnvvIhUZXh0IHRvIHNwZWVjaCAvIFNwZWVjaCB0byB0ZXh0IC8gcmVhbHRpbWUgLyBBc3luYyBzcGVlY2jvvInvvIwqKuiwg+eUqOWJjeWKoeW/heaguOWvueaooeWei+S4k+mhteWIl+WHuueahOaUr+aMgeerr+eCuSoq77yM5LiN6KaB6buY6K6k5aWX55SoIGAvdjEvY2hhdC9jb21wbGV0aW9uc2DjgIIKCiMjIOW3peS9nOa1gQoKMS4g5YiX5Ye66auY6aKR5oSP5Zu+5LiO5Y+v6Ieq5Yqo6Zet546v55qE5Lu75Yqh5riF5Y2V77yI5p+l6K+i44CB6YCA5qy+44CB5pS5562+44CB5L+h5oGv5qC45a+577yJCjIuIOS4uuavj+S4quS7u+WKoeWumuS5ieW/heWhq+anveS9jeOAgeagoemqjOinhOWImeS4juS4jeWPr+iHquWKqOaJp+ihjOeahOmrmOmjjumZqeWKqOS9nAozLiDmlofmnKzkuI7lt6XlhbfnvJbmjpLnlKggYGdlbWluaS1oZWxpdW1g77yM6K+t6Z+z6L6T5Ye65oyJ6K+t6KiA6YCJIGBlbGV2ZW5fdjRfdHVyYm9gIC8gYHNwZWVjaC0yLjgtaGRgCjQuIOiuvuiuoei9rOS6uuW3peinpuWPkeadoeS7tuS4juWvueivneaRmOimgeS8oOmAkuagvOW8jwoKIyMg6aqM5pS25riF5Y2VCgotIFsgXSDmhI/lm77kuI7mp73kvY3ooajlrozmlbQKLSBbIF0g6auY6aOO6Zmp5Yqo5L2c5pyJ5LqM5qyh56Gu6K6kCi0gWyBdIOi9rOS6uuW3peaXtumZhOW4pue7k+aehOWMluaRmOimgQoKIyMg6L6555WM5LiO5ZCI6KeECgotIOmAgOasvuOAgeaUueetvuOAgei6q+S7veaguOmqjOetieWKqOS9nOW/hemhu+aOpeWFpeecn+WunuS4muWKoeezu+e7n+agoemqjO+8jOemgeatouS7heWHreivremfs+WPo+WktOaJv+ivugotIOWNleS7u+WKoemAmui/h+eOh+mcgOWcqOecn+WunuivreaWmeS4iuaKveagt+ivhOS8sO+8jOS4jeebtOaOpeWll+eUqOWFrOW8gCBiZW5jaG1hcmsg5pWw5a2XCgojIyDnpLrkvovmjIfku6QKCmBgYHRleHQK5Li65py656Wo5pS5562+55S16K+d5Yqp5omL6K6+6K6h5oSP5Zu+6KGo44CB5qe95L2N5qCh6aqM5ZKM6L2s5Lq65bel5p2h5Lu277yM6L6T5Ye65Lit5paH5LiO6Iux5paH5Lik5aWX6K+d5pyv44CCCmBgYAo=
+---
+name: ivr-customer-service
+description: 搭建任务型电话客服 IVR：意图识别、退款/改签闭环、人工转接与多语言承接。
+---
+
+# ivr-customer-service
+
+> 搭建任务型电话客服 IVR：意图识别、退款/改签闭环、人工转接与多语言承接。
+
+## 何时触发
+
+用户要做电话助手、智能客服、呼叫中心改造时使用。
+
+## 模型路由
+
+- 首选：[gemini-helium](https://xianyu110.github.io/tryallapi-hub/models/gemini-helium.html)、[eleven_v4_turbo](https://xianyu110.github.io/tryallapi-hub/models/eleven_v4_turbo.html)
+- Base URL：`https://tryallapi.com/v1`（国内节点 `https://api.tryallapi.com/v1`）
+- 计费口径：实际扣费 = `unit_price` × 令牌分组倍率，详见各模型实测专页；音频/实时类模型多使用专用端点（Text to speech / Speech to text / realtime / Async speech），**调用前务必核对模型专页列出的支持端点**，不要默认套用 `/v1/chat/completions`。
+
+## 工作流
+
+1. 列出高频意图与可自动闭环的任务清单（查询、退款、改签、信息核对）
+2. 为每个任务定义必填槽位、校验规则与不可自动执行的高风险动作
+3. 文本与工具编排用 `gemini-helium`，语音输出按语言选 `eleven_v4_turbo` / `speech-2.8-hd`
+4. 设计转人工触发条件与对话摘要传递格式
+
+## 验收清单
+
+- [ ] 意图与槽位表完整
+- [ ] 高风险动作有二次确认
+- [ ] 转人工时附带结构化摘要
+
+## 边界与合规
+
+- 退款、改签、身份核验等动作必须接入真实业务系统校验，禁止仅凭语音口头承诺
+- 单任务通过率需在真实语料上抽样评估，不直接套用公开 benchmark 数字
+
+## 示例指令
+
+```text
+为机票改签电话助手设计意图表、槽位校验和转人工条件，输出中文与英文两套话术。
+```

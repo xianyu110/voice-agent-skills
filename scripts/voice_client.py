@@ -1,1 +1,69 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJUcnlBbGxBUEkg6K+t6Z+zIEFnZW50IOi+heWKqeiEmuacrO+8muaguOWvueaooeWei+aUr+aMgeerr+eCueS4juaWh+acrOS+p+e8luaOkuOAggoK55So5rOV77yaCiAgICBleHBvcnQgVFJZQUxMQVBJX0tFWT0i5L2g55qE5a+G6ZKlIgogICAgcHl0aG9uIHNjcmlwdHMvdm9pY2VfY2xpZW50LnB5IC0tbGlzdC1tb2RlbHMKICAgIHB5dGhvbiBzY3JpcHRzL3ZvaWNlX2NsaWVudC5weSAtLW9yY2hlc3RyYXRlICLorr7orqHmlLnnrb7nlLXor53liqnmiYvnmoTmhI/lm77ooajlkozlhZzlupXor53mnK8iCgror7TmmI7vvJoKICAgIOmfs+mikS/lrp7ml7bmqKHlnovvvIhUVFMgLyBTVFQgLyByZWFsdGltZSAvIEFzeW5jIHNwZWVjaO+8ieWkmuS9v+eUqOS4k+eUqOerr+eCue+8mwogICAg6K+35LulIGh0dHBzOi8veGlhbnl1MTEwLmdpdGh1Yi5pby90cnlhbGxhcGktaHViL21vZGVscy88bW9kZWw+Lmh0bWwg5YiX5Ye655qE5pSv5oyB56uv54K55Li65YeG44CCCiAgICDmnKzohJrmnKznmoQgLS1vcmNoZXN0cmF0ZSDku4XosIPnlKjmlofmnKzkvqcgT3BlbkFJIOWFvOWuuSBjaGF0IGNvbXBsZXRpb25z77yM55So5LqO57yW5o6S44CB6LSo5qOA5LiO6K+d5pyv55Sf5oiQ44CCCiIiIgppbXBvcnQgYXJncGFyc2UKaW1wb3J0IGpzb24KaW1wb3J0IG9zCmltcG9ydCB1cmxsaWIucmVxdWVzdAoKQkFTRSA9IG9zLmVudmlyb24uZ2V0KCJUUllBTExBUElfQkFTRV9VUkwiLCAiaHR0cHM6Ly90cnlhbGxhcGkuY29tL3YxIikKS0VZID0gb3MuZW52aXJvbi5nZXQoIlRSWUFMTEFQSV9LRVkiLCAiIikKT1JDSEVTVFJBVE9SID0gb3MuZW52aXJvbi5nZXQoIlRSWUFMTEFQSV9PUkNIRVNUUkFUT1IiLCAiZ2VtaW5pLWhlbGl1bSIpCgpWT0lDRV9JRFMgPSBbCiAgICAicXdlbjMuOC1vbW5pLWZsYXNoLXJlYWx0aW1lIiwgImdlbWluaS0zLjgtZmxhc2gtdHRzIiwgImVsZXZlbl92NF90dXJibyIsCiAgICAiZWxldmVuX2ZsYXNoX3YyXzUiLCAic2NyaWJlX3YzIiwgInNjcmliZV92MiIsICJzcGVlY2gtMi44LWhkIiwKICAgICJzcGVlY2gtMi44LXR1cmJvIiwgIk1pbmlNYXgtVm9pY2UtRGVzaWduIiwKXQoKCmRlZiBsaXN0X21vZGVscygpOgogICAgaWYgbm90IEtFWToKICAgICAgICByYWlzZSBTeXN0ZW1FeGl0KCLor7flhYjorr7nva4gVFJZQUxMQVBJX0tFWSIpCiAgICByZXEgPSB1cmxsaWIucmVxdWVzdC5SZXF1ZXN0KAogICAgICAgIEJBU0UucnN0cmlwKCIvIikgKyAiL21vZGVscyIsCiAgICAgICAgaGVhZGVycz17IkF1dGhvcml6YXRpb24iOiAiQmVhcmVyICIgKyBLRVksICJBY2NlcHQiOiAiYXBwbGljYXRpb24vanNvbiJ9LAogICAgKQogICAgd2l0aCB1cmxsaWIucmVxdWVzdC51cmxvcGVuKHJlcSwgdGltZW91dD0zMCkgYXMgcmVzcDoKICAgICAgICBkYXRhID0ganNvbi5sb2FkcyhyZXNwLnJlYWQoKS5kZWNvZGUoInV0Zi04IikpCiAgICBpZHMgPSB7bS5nZXQoImlkIikgZm9yIG0gaW4gZGF0YS5nZXQoImRhdGEiLCBbXSl9CiAgICBmb3IgbWlkIGluIFZPSUNFX0lEUzoKICAgICAgICBwcmludChmInsnT0sgJyBpZiBtaWQgaW4gaWRzIGVsc2UgJ04vQSd9IHttaWR9ICBodHRwczovL3hpYW55dTExMC5naXRodWIuaW8vdHJ5YWxsYXBpLWh1Yi9tb2RlbHMve21pZH0uaHRtbCIpCgoKZGVmIG9yY2hlc3RyYXRlKHByb21wdCk6CiAgICBpZiBub3QgS0VZOgogICAgICAgIHJhaXNlIFN5c3RlbUV4aXQoIuivt+WFiOiuvue9riBUUllBTExBUElfS0VZIikKICAgIGZyb20gb3BlbmFpIGltcG9ydCBPcGVuQUkKICAgIGNsaWVudCA9IE9wZW5BSShhcGlfa2V5PUtFWSwgYmFzZV91cmw9QkFTRSkKICAgIHJlc3AgPSBjbGllbnQuY2hhdC5jb21wbGV0aW9ucy5jcmVhdGUoCiAgICAgICAgbW9kZWw9T1JDSEVTVFJBVE9SLAogICAgICAgIG1lc3NhZ2VzPVsKICAgICAgICAgICAgeyJyb2xlIjogInN5c3RlbSIsICJjb250ZW50IjogIuS9oOaYr+ivremfsyBBZ2VudCDmnrbmnoTluIjvvIzovpPlh7rnirbmgIHmnLrjgIHor53mnK/kuI7pqozmlLbmuIXljZXvvIzlubbmoIfms6jpnIDkurrlt6Xnoa7orqTnmoTlkIjop4TngrnjgIIifSwKICAgICAgICAgICAgeyJyb2xlIjogInVzZXIiLCAiY29udGVudCI6IHByb21wdH0sCiAgICAgICAgXSwKICAgICkKICAgIHByaW50KHJlc3AuY2hvaWNlc1swXS5tZXNzYWdlLmNvbnRlbnQpCgoKaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIHAgPSBhcmdwYXJzZS5Bcmd1bWVudFBhcnNlcigpCiAgICBwLmFkZF9hcmd1bWVudCgiLS1saXN0LW1vZGVscyIsIGFjdGlvbj0ic3RvcmVfdHJ1ZSIsIGhlbHA9IuaguOWvueivremfs+aooeWei+aYr+WQpuWcqOi0puWPt+WPr+eUqOWIl+ihqOS4rSIpCiAgICBwLmFkZF9hcmd1bWVudCgiLS1vcmNoZXN0cmF0ZSIsIG1ldGF2YXI9IlBST01QVCIsIGhlbHA9Iuiwg+eUqOaWh+acrOS+p+e8luaOkuaooeWeiyIpCiAgICBhID0gcC5wYXJzZV9hcmdzKCkKICAgIGlmIGEubGlzdF9tb2RlbHM6CiAgICAgICAgbGlzdF9tb2RlbHMoKQogICAgZWxpZiBhLm9yY2hlc3RyYXRlOgogICAgICAgIG9yY2hlc3RyYXRlKGEub3JjaGVzdHJhdGUpCiAgICBlbHNlOgogICAgICAgIHAucHJpbnRfaGVscCgpCg==
+#!/usr/bin/env python3
+"""TryAllAPI 语音 Agent 辅助脚本：核对模型支持端点与文本侧编排。
+
+用法：
+    export TRYALLAPI_KEY="你的密钥"
+    python scripts/voice_client.py --list-models
+    python scripts/voice_client.py --orchestrate "设计改签电话助手的意图表和兜底话术"
+
+说明：
+    音频/实时模型（TTS / STT / realtime / Async speech）多使用专用端点；
+    请以 https://xianyu110.github.io/tryallapi-hub/models/<model>.html 列出的支持端点为准。
+    本脚本的 --orchestrate 仅调用文本侧 OpenAI 兼容 chat completions，用于编排、质检与话术生成。
+"""
+import argparse
+import json
+import os
+import urllib.request
+
+BASE = os.environ.get("TRYALLAPI_BASE_URL", "https://tryallapi.com/v1")
+KEY = os.environ.get("TRYALLAPI_KEY", "")
+ORCHESTRATOR = os.environ.get("TRYALLAPI_ORCHESTRATOR", "gemini-helium")
+
+VOICE_IDS = [
+    "qwen3.8-omni-flash-realtime", "gemini-3.8-flash-tts", "eleven_v4_turbo",
+    "eleven_flash_v2_5", "scribe_v3", "scribe_v2", "speech-2.8-hd",
+    "speech-2.8-turbo", "MiniMax-Voice-Design",
+]
+
+
+def list_models():
+    if not KEY:
+        raise SystemExit("请先设置 TRYALLAPI_KEY")
+    req = urllib.request.Request(
+        BASE.rstrip("/") + "/models",
+        headers={"Authorization": "Bearer " + KEY, "Accept": "application/json"},
+    )
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        data = json.loads(resp.read().decode("utf-8"))
+    ids = {m.get("id") for m in data.get("data", [])}
+    for mid in VOICE_IDS:
+        print(f"{'OK ' if mid in ids else 'N/A'} {mid}  https://xianyu110.github.io/tryallapi-hub/models/{mid}.html")
+
+
+def orchestrate(prompt):
+    if not KEY:
+        raise SystemExit("请先设置 TRYALLAPI_KEY")
+    from openai import OpenAI
+    client = OpenAI(api_key=KEY, base_url=BASE)
+    resp = client.chat.completions.create(
+        model=ORCHESTRATOR,
+        messages=[
+            {"role": "system", "content": "你是语音 Agent 架构师，输出状态机、话术与验收清单，并标注需人工确认的合规点。"},
+            {"role": "user", "content": prompt},
+        ],
+    )
+    print(resp.choices[0].message.content)
+
+
+if __name__ == "__main__":
+    p = argparse.ArgumentParser()
+    p.add_argument("--list-models", action="store_true", help="核对语音模型是否在账号可用列表中")
+    p.add_argument("--orchestrate", metavar="PROMPT", help="调用文本侧编排模型")
+    a = p.parse_args()
+    if a.list_models:
+        list_models()
+    elif a.orchestrate:
+        orchestrate(a.orchestrate)
+    else:
+        p.print_help()

@@ -1,1 +1,42 @@
-LS0tCm5hbWU6IGFwcG9pbnRtZW50LWJvb2tpbmcKZGVzY3JpcHRpb246IOivremfs+mihOe6puOAgeaUueacn+S4juaXpeeoi+ehruiupO+8muaXtumXtOino+aekOOAgeWGsueqgeajgOa1i+OAgeehruiupOWbnuaJp+S4juaPkOmGkuOAggotLS0KCiMgYXBwb2ludG1lbnQtYm9va2luZwoKPiDor63pn7PpooTnuqbjgIHmlLnmnJ/kuI7ml6XnqIvnoa7orqTvvJrml7bpl7Top6PmnpDjgIHlhrLnqoHmo4DmtYvjgIHnoa7orqTlm57miafkuI7mj5DphpLjgIIKCiMjIOS9leaXtuinpuWPkQoK55So5oi36KaB5YGa6K+K5omAL+mXqOW6ly/mlL/liqEv5LiK6Zeo5pyN5Yqh55qE55S16K+d6aKE57qm5pe25L2/55So44CCCgojIyDmqKHlnovot6/nlLEKCi0g6aaW6YCJ77yaW2dlbWluaS1oZWxpdW1dKGh0dHBzOi8veGlhbnl1MTEwLmdpdGh1Yi5pby90cnlhbGxhcGktaHViL21vZGVscy9nZW1pbmktaGVsaXVtLmh0bWwp44CBW2dlbWluaS0zLjgtZmxhc2gtdHRzXShodHRwczovL3hpYW55dTExMC5naXRodWIuaW8vdHJ5YWxsYXBpLWh1Yi9tb2RlbHMvZ2VtaW5pLTMuOC1mbGFzaC10dHMuaHRtbCkKLSBCYXNlIFVSTO+8mmBodHRwczovL3RyeWFsbGFwaS5jb20vdjFg77yI5Zu95YaF6IqC54K5IGBodHRwczovL2FwaS50cnlhbGxhcGkuY29tL3YxYO+8iQotIOiuoei0ueWPo+W+hO+8muWunumZheaJo+i0uSA9IGB1bml0X3ByaWNlYCDDlyDku6TniYzliIbnu4TlgI3njofvvIzor6bop4HlkITmqKHlnovlrp7mtYvkuJPpobXvvJvpn7PpopEv5a6e5pe257G75qih5Z6L5aSa5L2/55So5LiT55So56uv54K577yIVGV4dCB0byBzcGVlY2ggLyBTcGVlY2ggdG8gdGV4dCAvIHJlYWx0aW1lIC8gQXN5bmMgc3BlZWNo77yJ77yMKirosIPnlKjliY3liqHlv4XmoLjlr7nmqKHlnovkuJPpobXliJflh7rnmoTmlK/mjIHnq6/ngrkqKu+8jOS4jeimgem7mOiupOWll+eUqCBgL3YxL2NoYXQvY29tcGxldGlvbnNg44CCCgojIyDlt6XkvZzmtYEKCjEuIOWumuS5ieWPr+mihOe6puaXtuauteOAgei1hOa6kOWuuemHj+S4juiKguWBh+aXpeinhOWImQoyLiDop6PmnpDnm7jlr7nml7bpl7TvvIjjgIzkuIvlkajkuInkuIvljYjjgI3vvInlubbovpPlh7rmoIflh4bljJYgSVNPIOaXtumXtO+8jOatp+S5ieaXtuS4u+WKqOWkjei/sOehruiupAozLiDosIPnlKjmjpLnj63ns7vnu5/lgZrlhrLnqoHmo4DmtYvvvIzlho3nlJ/miJDor63pn7Pnoa7orqTkuI7nn63kv6Ev5pel5Y6G5Zue5omnCjQuIOeUqCBgZ2VtaW5pLWhlbGl1bWAg5YGa5bel5YW36LCD55So57yW5o6S77yMYGdlbWluaS0zLjgtZmxhc2gtdHRzYCDmkq3miqXnoa7orqQKCiMjIOmqjOaUtua4heWNlQoKLSBbIF0g55u45a+55pe26Ze06Kej5p6Q5pyJ5q2n5LmJ5aSE55CGCi0gWyBdIOi1hOa6kOWGsueqgSBEZXRlY3Rpb24g5pyJ5Zue6YCA5pa55qGICi0gWyBdIOehruiupOWbnuaJp+WQq+aXtumXtC/lnLDngrkv5Y+W5raI5pa55byPCgojIyDovrnnlYzkuI7lkIjop4QKCi0g5Lu75L2V6aKE57qm6JC95bqT5YmN5b+F6aG75LqM5qyh56Gu6K6k77yM6YG/5YWN6K+v5ZCs6YCg5oiQ5a6e6ZmF5Y2g55SoCi0g5pe25Yy65LiO6JCl5Lia5pe26Ze06ZyA5pi+5byP5Lyg5YWl77yM5LiN6Z2g5qih5Z6L54yc5rWLCgojIyDnpLrkvovmjIfku6QKCmBgYHRleHQK5oqK44CM5LiL5ZGo5LiJ5LiL5Y2I5Lik54K577yM5Lik5Lq677yM5YGa44CC44CN6KGl5YWo5oiQ5qCH5YeG6aKE57qm5Y2V77yM5oyH5Ye65q2n5LmJ5bm257uZ5Ye656Gu6K6k6K+d5pyv44CCCmBgYAo=
+---
+name: appointment-booking
+description: 语音预约、改期与日程确认：时间解析、冲突检测、确认回执与提醒。
+---
+
+# appointment-booking
+
+> 语音预约、改期与日程确认：时间解析、冲突检测、确认回执与提醒。
+
+## 何时触发
+
+用户要做诊所/门店/政务/上门服务的电话预约时使用。
+
+## 模型路由
+
+- 首选：[gemini-helium](https://xianyu110.github.io/tryallapi-hub/models/gemini-helium.html)、[gemini-3.8-flash-tts](https://xianyu110.github.io/tryallapi-hub/models/gemini-3.8-flash-tts.html)
+- Base URL：`https://tryallapi.com/v1`（国内节点 `https://api.tryallapi.com/v1`）
+- 计费口径：实际扣费 = `unit_price` × 令牌分组倍率，详见各模型实测专页；音频/实时类模型多使用专用端点（Text to speech / Speech to text / realtime / Async speech），**调用前务必核对模型专页列出的支持端点**，不要默认套用 `/v1/chat/completions`。
+
+## 工作流
+
+1. 定义可预约时段、资源容量与节假日规则
+2. 解析相对时间（「下周三下午」）并输出标准化 ISO 时间，歧义时主动复述确认
+3. 调用排班系统做冲突检测，再生成语音确认与短信/日历回执
+4. 用 `gemini-helium` 做工具调用编排，`gemini-3.8-flash-tts` 播报确认
+
+## 验收清单
+
+- [ ] 相对时间解析有歧义处理
+- [ ] 资源冲突 Detection 有回退方案
+- [ ] 确认回执含时间/地点/取消方式
+
+## 边界与合规
+
+- 任何预约落库前必须二次确认，避免误听造成实际占用
+- 时区与营业时间需显式传入，不靠模型猜测
+
+## 示例指令
+
+```text
+把「下周三下午两点，两人，做。」补全成标准预约单，指出歧义并给出确认话术。
+```

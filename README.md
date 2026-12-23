@@ -1,1 +1,98 @@
-PGRpdiBhbGlnbj0iY2VudGVyIj4KCiMg8J+Ome+4jyBWb2ljZSBBZ2VudCBTa2lsbHMKCioqMTIg5Liq5a6e5pe26K+t6Z+zIC8g55S16K+dIEFnZW50IFNraWxscyDCtyDlhajlj4zlt6Xlr7nor50gwrcgSVZSIOWuouacjSDCtyDphY3pn7Mgwrcg6L2s5YaZIMK3IOi0qOajgCoqCgpbIVtBZ2VudCBTa2lsbHNdKGh0dHBzOi8vaW1nLnNoaWVsZHMuaW8vYmFkZ2UvQWdlbnQlMjBTa2lsbHMtMTItOGI1Y2Y2KV0oIy1za2lsbHMtLeaKgOiDveWIl+ihqCkKWyFbQ2xhdWRlIENvZGVdKGh0dHBzOi8vaW1nLnNoaWVsZHMuaW8vYmFkZ2UvQ2xhdWRlJTIwQ29kZS1yZWFkeS1kOTc3NTcpXSgjLeWuieijhSkKWyFbQ29kZXhdKGh0dHBzOi8vaW1nLnNoaWVsZHMuaW8vYmFkZ2UvQ29kZXgtcmVhZHktMTExMTExKV0oIy3lronoo4UpClshW0N1cnNvcl0oaHR0cHM6Ly9pbWcuc2hpZWxkcy5pby9iYWRnZS9DdXJzb3ItcmVhZHktMjU2M2ViKV0oIy3lronoo4UpClshW1RyeUFsbEFQSSDlrp7mtYtdKGh0dHBzOi8vaW1nLnNoaWVsZHMuaW8vYmFkZ2UvVHJ5QWxsQVBJLTEwJTIw6K+t6Z+z5qih5Z6LLTA1OTY2OSldKCMt5a6e5rWL5YWl5Y+jLS10cnlhbGxhcGkpClshW0xpY2Vuc2U6IE1JVF0oaHR0cHM6Ly9pbWcuc2hpZWxkcy5pby9iYWRnZS9MaWNlbnNlLU1JVC15ZWxsb3cuc3ZnKV0oTElDRU5TRSkKClvkuK3mloddKCMt5Lit5paHKSDCtyBbRW5nbGlzaF0oIy1lbmdsaXNoKSDCtyBbU2tpbGxzIOWIl+ihqF0oIy1za2lsbHMtLeaKgOiDveWIl+ihqCkgwrcgW+aooeWei+i3r+eUsV0oIy3mqKHlnovot6/nlLEpCgo8L2Rpdj4KCi0tLQoKIyMg8J+HqPCfh7Mg5Lit5paHCgo+ICMjIyDwn5qAIOWcqOWTqumHjOeUqO+8iOW3suWunua1i+WPr+eUqO+8iQo+Cj4gLSAqKlRyeUFsbEFQSSDnu5/kuIDlhaXlj6MqKu+8mjxodHRwczovL3RyeWFsbGFwaS5jb20vPiDvvIhPcGVuQUkg5YW85a6577yMYGh0dHBzOi8vdHJ5YWxsYXBpLmNvbS92MWDvvJvlm73lhoXoioLngrkgYGh0dHBzOi8vYXBpLnRyeWFsbGFwaS5jb20vdjFg77yJCj4gLSAqKjI3OCDmqKHlnovlrp7mtYvmsYfmgLsqKu+8mjxodHRwczovL3hpYW55dTExMC5naXRodWIuaW8vdHJ5YWxsYXBpLWh1Yi8+IO+9nCBb5YWo6YOo6K+t6Z+zL+mfs+inhumikeaooeWei+e0ouW8lV0oaHR0cHM6Ly94aWFueXUxMTAuZ2l0aHViLmlvL3RyeWFsbGFwaS1odWIvI+WFqOaooeWei+e0ouW8lSkKPiAtICoq6K+t6Z+z5qih5Z6L6YCf5p+l6KGoKirvvJpbcmVmZXJlbmNlcy9tb2RlbHMubWRdKHJlZmVyZW5jZXMvbW9kZWxzLm1kKQoKMjAyNiDlubQgMTIg5pyI5piv5a6e5pe26K+t6Z+z5qih5Z6L6ZuG5Lit54iG5Y+R55qE5LiA5Liq5pyI77ya5YWo5Y+M5bel44CM6L655ZCs6L6555yL6L656K+044CN44CB5aSa6K+t6KiA5Lu75Yqh5Z6L55S16K+d5Yqp5omL44CB6ZW/6Z+z6aKR6L2s5YaZ5ZCM5pe25Yi35paw5qac5Y2V44CC5pys5LuT5bqT5oqK44CM5YGa5LiA5Liq6IO95LiK57q/55qE6K+t6Z+zIEFnZW5044CN5ouG5oiQICoqMTIg5Liq5Y+v5Y2V54us5a6J6KOF55qEIEFnZW50IFNraWxsKirvvIzmr4/kuKogc2tpbGwg5piO56Gu6Kem5Y+R5p2h5Lu244CB5qih5Z6L6Lev55Sx44CB5bel5L2c5rWB44CB6aqM5pS25riF5Y2V5LiO5ZCI6KeE6L6555WM44CCCgojIyMg4pqhIOS4gOihjOWuieijhQoKYGBgYmFzaApucHggc2tpbGxzIGFkZCB4aWFueXUxMTAvdm9pY2UtYWdlbnQtc2tpbGxzCmBgYAoK5oiW5omL5Yqo5a6J6KOF77yaCgpgYGBiYXNoCmdpdCBjbG9uZSBodHRwczovL2dpdGh1Yi5jb20veGlhbnl1MTEwL3ZvaWNlLWFnZW50LXNraWxscy5naXQKbWtkaXIgLXAgfi8uY2xhdWRlL3NraWxscyAmJiBjcCAtciB2b2ljZS1hZ2VudC1za2lsbHMvc2tpbGxzLyogfi8uY2xhdWRlL3NraWxscy8KIyBDb2RleDogfi8uY29kZXgvc2tpbGxzLyAgIEN1cnNvcjogLmN1cnNvci9za2lsbHMvCmBgYAoKIyMjIFNraWxscyDliJfooagKCnwgIyB8IFNraWxsIHwg6Kej5Yaz5LuA5LmI6Zeu6aKYIHwKfC0tLXwtLS18LS0tfAp8IDEgfCBbYGZ1bGwtZHVwbGV4LWRpYWxvZ3VlYF0oc2tpbGxzL2Z1bGwtZHVwbGV4LWRpYWxvZ3VlL1NLSUxMLm1kKSB8IOWFqOWPjOW3peWvueivneOAgeWMuuWIhumZhOWSjOS4juaJk+aWreOAgeeKtuaAgeacuiB8CnwgMiB8IFtgaXZyLWN1c3RvbWVyLXNlcnZpY2VgXShza2lsbHMvaXZyLWN1c3RvbWVyLXNlcnZpY2UvU0tJTEwubWQpIHwg55S16K+dIElWUuOAgemAgOasvi/mlLnnrb7pl63njq/jgIHovazkurrlt6UgfAp8IDMgfCBbYGFwcG9pbnRtZW50LWJvb2tpbmdgXShza2lsbHMvYXBwb2ludG1lbnQtYm9va2luZy9TS0lMTC5tZCkgfCDor63pn7PpooTnuqbjgIHml7bpl7TmrafkuYnjgIHlhrLnqoHmo4DmtYsgfAp8IDQgfCBbYG11bHRpbGluZ3VhbC1kdWJiaW5nYF0oc2tpbGxzL211bHRpbGluZ3VhbC1kdWJiaW5nL1NLSUxMLm1kKSB8IOWkmuivreiogOmFjemfs+OAgeacr+ivreihqOOAgeaXtumVv+Wvuem9kCB8CnwgNSB8IFtgbWVldGluZy10cmFuc2NyaXB0aW9uYF0oc2tpbGxzL21lZXRpbmctdHJhbnNjcmlwdGlvbi9TS0lMTC5tZCkgfCDkvJrorq7ovazlhpnjgIHor7Tor53kurrliIbnprvjgIHluKbml7bpl7TnoIHnuqropoEgfAp8IDYgfCBbYHZvaWNlLWNsb25pbmctY29uc2VudGBdKHNraWxscy92b2ljZS1jbG9uaW5nLWNvbnNlbnQvU0tJTEwubWQpIHwg6Z+z6Imy6K6+6K6h44CB5aOw6Z+z5o6I5p2D5LiO55WZ55eVIHwKfCA3IHwgW2B0dHMtYmF0Y2gtcHJvZHVjdGlvbmBdKHNraWxscy90dHMtYmF0Y2gtcHJvZHVjdGlvbi9TS0lMTC5tZCkgfCDmibnph48gVFRT44CB5pat54K557ut6LeR44CB6aKE566X5LiK6ZmQ5LiO5a2X5bmVIHwKfCA4IHwgW2B2b2ljZS1xYS1ldmFsdWF0aW9uYF0oc2tpbGxzL3ZvaWNlLXFhLWV2YWx1YXRpb24vU0tJTEwubWQpIHwg6K+t6Z+zIEFnZW50IOi0qOajgOOAgXJ1YnJpYyDkuI7lm57lvZLmtYvor5UgfAp8IDkgfCBbYHJlYWx0aW1lLXRvb2wtY2FsbGluZ2BdKHNraWxscy9yZWFsdGltZS10b29sLWNhbGxpbmcvU0tJTEwubWQpIHwg5a6e5pe26K+t6Z+z5bel5YW36LCD55So44CB5bmC562J5LiO54q25oCB5py6IHwKfCAxMCB8IFtgYXVkaW8tcHJlcHJvY2Vzc2luZ2BdKHNraWxscy9hdWRpby1wcmVwcm9jZXNzaW5nL1NLSUxMLm1kKSB8IOmZjeWZquOAgeWIh+WIhuOAgeWTjeW6puW9kuS4gOOAgeaXtumXtOeggeaYoOWwhCB8CnwgMTEgfCBbYHZvaWNlLWF2YXRhci1saXBzeW5jYF0oc2tpbGxzL3ZvaWNlLWF2YXRhci1saXBzeW5jL1NLSUxMLm1kKSB8IOaVsOWtl+S6uuWPo+aSreOAgeWIhumVnOihqOS4jumfs+eUu+WQjOatpSB8CnwgMTIgfCBbYHZvaWNlLWVycm9yLXJlY292ZXJ5YF0oc2tpbGxzL3ZvaWNlLWVycm9yLXJlY292ZXJ5L1NLSUxMLm1kKSB8IOaWree9kS/otoXml7Yv54aU5pat5LiO5oiQ5pys5o6n5Yi2IHwKCiMjIyDmqKHlnovot6/nlLEKCi0g5a6e5pe25a+56K+d57yW5o6S77yaW2Bxd2VuMy44LW9tbmktZmxhc2gtcmVhbHRpbWVgXShodHRwczovL3hpYW55dTExMC5naXRodWIuaW8vdHJ5YWxsYXBpLWh1Yi9tb2RlbHMvcXdlbjMuOC1vbW5pLWZsYXNoLXJlYWx0aW1lLmh0bWwp77yI56uv54K5IGByZWFsdGltZWDvvIkKLSBUVFPvvJpbYGVsZXZlbl92NF90dXJib2BdKGh0dHBzOi8veGlhbnl1MTEwLmdpdGh1Yi5pby90cnlhbGxhcGktaHViL21vZGVscy9lbGV2ZW5fdjRfdHVyYm8uaHRtbCkgwrcgW2BlbGV2ZW5fZmxhc2hfdjJfNWBdKGh0dHBzOi8veGlhbnl1MTEwLmdpdGh1Yi5pby90cnlhbGxhcGktaHViL21vZGVscy9lbGV2ZW5fZmxhc2hfdjJfNS5odG1sKSDCtyBbYGdlbWluaS0zLjgtZmxhc2gtdHRzYF0oaHR0cHM6Ly94aWFueXUxMTAuZ2l0aHViLmlvL3RyeWFsbGFwaS1odWIvbW9kZWxzL2dlbWluaS0zLjgtZmxhc2gtdHRzLmh0bWwpIMK3IFtgc3BlZWNoLTIuOC1oZGBdKGh0dHBzOi8veGlhbnl1MTEwLmdpdGh1Yi5pby90cnlhbGxhcGktaHViL21vZGVscy9zcGVlY2gtMi44LWhkLmh0bWwpCi0gU1RU77yaW2BzY3JpYmVfdjNgXShodHRwczovL3hpYW55dTExMC5naXRodWIuaW8vdHJ5YWxsYXBpLWh1Yi9tb2RlbHMvc2NyaWJlX3YzLmh0bWwpIMK3IFtgc2NyaWJlX3YyYF0oaHR0cHM6Ly94aWFueXUxMTAuZ2l0aHViLmlvL3RyeWFsbGFwaS1odWIvbW9kZWxzL3NjcmliZV92Mi5odG1sKQotIOmfs+iJsuiuvuiuoe+8mltgTWluaU1heC1Wb2ljZS1EZXNpZ25gXShodHRwczovL3hpYW55dTExMC5naXRodWIuaW8vdHJ5YWxsYXBpLWh1Yi9tb2RlbHMvTWluaU1heC1Wb2ljZS1EZXNpZ24uaHRtbCkKLSDku7vliqHnvJbmjpLkuI7otKjmo4DvvJpbYGdlbWluaS1oZWxpdW1gXShodHRwczovL3hpYW55dTExMC5naXRodWIuaW8vdHJ5YWxsYXBpLWh1Yi9tb2RlbHMvZ2VtaW5pLWhlbGl1bS5odG1sKQoKIyMjIOW/q+mAn+ajgOafpeWPr+eUqOerr+eCuQoKYGBgYmFzaApleHBvcnQgVFJZQUxMQVBJX0tFWT0i5L2g55qE5a+G6ZKlIgpweXRob24gc2NyaXB0cy92b2ljZV9jbGllbnQucHkgLS1saXN0LW1vZGVscwpgYGAKCj4g6Z+z6aKRL+WunuaXtuaooeWei+WkmuS9v+eUqOS4k+eUqOerr+eCue+8iFRleHQgdG8gc3BlZWNoIC8gU3BlZWNoIHRvIHRleHQgLyByZWFsdGltZSAvIEFzeW5jIHNwZWVjaO+8ie+8jOivt+S7peWQhOaooeWei+Wunua1i+S4k+mhteWIl+WHuueahOaUr+aMgeerr+eCueS4uuWHhu+8jOS4jeimgem7mOiupOWll+eUqCBjaGF0IGNvbXBsZXRpb25z44CCCgojIyMg5a6e5rWL5YWl5Y+jIC8gVHJ5QWxsQVBJCgotIPCfk4ogWzI3OCDmqKHlnovlrp7mtYvmsYfmgLvnq5nvvIjlkKvku7fmoLzjgIHliIbnu4TlgI3njofjgIHmlK/mjIHnq6/ngrnvvIldKGh0dHBzOi8veGlhbnl1MTEwLmdpdGh1Yi5pby90cnlhbGxhcGktaHViLykKLSDwn5SOIFtxd2VuMy44LW9tbmktZmxhc2gtcmVhbHRpbWUg5a6e5rWL5LiT6aG1XShodHRwczovL3hpYW55dTExMC5naXRodWIuaW8vdHJ5YWxsYXBpLWh1Yi9tb2RlbHMvcXdlbjMuOC1vbW5pLWZsYXNoLXJlYWx0aW1lLmh0bWwpCi0g8J+UjiBbc2NyaWJlX3YzIOWunua1i+S4k+mhtV0oaHR0cHM6Ly94aWFueXUxMTAuZ2l0aHViLmlvL3RyeWFsbGFwaS1odWIvbW9kZWxzL3NjcmliZV92My5odG1sKQotIPCflI4gW2VsZXZlbl92NF90dXJibyDlrp7mtYvkuJPpobVdKGh0dHBzOi8veGlhbnl1MTEwLmdpdGh1Yi5pby90cnlhbGxhcGktaHViL21vZGVscy9lbGV2ZW5fdjRfdHVyYm8uaHRtbCkKLSDwn4yQIFtUcnlBbGxBUEkg5qih5Z6L5bm/5Zy6XShodHRwczovL3RyeWFsbGFwaS5jb20vcHJpY2luZykKCiMjIyDogZTns7vkuI7lhY3otKMKCumdnuWumOaWueekvuWMuuaVtOeQhu+8jOS4jiBHb29nbGUgLyBPcGVuQUkgLyBFbGV2ZW5MYWJzIC8gTWluaU1heCAvIOmYv+mHjOetieaooeWei+WOguWVhuaXoOWFs+OAguivt+WLv+S4iuS8oOacquaOiOadg+W9lemfs+aIluaPkOS6pOecn+WuniBBUEkgS2V577yb5Y+N6aaI6K+355SoIFtHaXRIdWIgSXNzdWUg6IGU57O76KGo5Y2VXShodHRwczovL2dpdGh1Yi5jb20veGlhbnl1MTEwL3ZvaWNlLWFnZW50LXNraWxscy9pc3N1ZXMvbmV3P3RlbXBsYXRlPWNvbnRhY3QueW1sKeOAggoKLS0tCgojIyDwn4es8J+HpyBFbmdsaXNoCgoxMiBpbnN0YWxsYWJsZSBBZ2VudCBTa2lsbHMgZm9yIGJ1aWxkaW5nIHByb2R1Y3Rpb24gdm9pY2UgYWdlbnRzOiBmdWxsLWR1cGxleCBkaWFsb2d1ZSwgdGFzay1vcmllbnRlZCBJVlIsIGJvb2tpbmcsIGR1YmJpbmcsIHRyYW5zY3JpcHRpb24sIHZvaWNlIGNsb25pbmcgY29uc2VudCwgYmF0Y2ggVFRTLCBRQSBldmFsdWF0aW9uLCByZWFsdGltZSB0b29sIGNhbGxpbmcsIGF1ZGlvIHByZXByb2Nlc3NpbmcsIGF2YXRhciBsaXBzeW5jLCBhbmQgZXJyb3IgcmVjb3ZlcnkuCgotICoqSW5zdGFsbCoqOiBgbnB4IHNraWxscyBhZGQgeGlhbnl1MTEwL3ZvaWNlLWFnZW50LXNraWxsc2AKLSAqKlZlcmlmaWVkIG1vZGVsIGh1YioqOiBbMjc4LW1vZGVsIGh1Yl0oaHR0cHM6Ly94aWFueXUxMTAuZ2l0aHViLmlvL3RyeWFsbGFwaS1odWIvKSDCtyBbdm9pY2UgbW9kZWwgcm91dGluZ10ocmVmZXJlbmNlcy9tb2RlbHMubWQpIMK3IGBodHRwczovL3RyeWFsbGFwaS5jb20vdjFgCi0gKipDb250YWN0Kio6IFtHaXRIdWIgSXNzdWUgZm9ybV0oaHR0cHM6Ly9naXRodWIuY29tL3hpYW55dTExMC92b2ljZS1hZ2VudC1za2lsbHMvaXNzdWVzL25ldz90ZW1wbGF0ZT1jb250YWN0LnltbCkgKG5vIGVtYWlsLCBubyBBUEkga2V5cykuCg==
+<div align="center">
+
+# 🎙️ Voice Agent Skills
+
+**12 个实时语音 / 电话 Agent Skills · 全双工对话 · IVR 客服 · 配音 · 转写 · 质检**
+
+[![Agent Skills](https://img.shields.io/badge/Agent%20Skills-12-8b5cf6)](#-skills--技能列表)
+[![Claude Code](https://img.shields.io/badge/Claude%20Code-ready-d97757)](#-安装)
+[![Codex](https://img.shields.io/badge/Codex-ready-111111)](#-安装)
+[![Cursor](https://img.shields.io/badge/Cursor-ready-2563eb)](#-安装)
+[![TryAllAPI 实测](https://img.shields.io/badge/TryAllAPI-10%20语音模型-059669)](#-实测入口--tryallapi)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+[中文](#-中文) · [English](#-english) · [Skills 列表](#-skills--技能列表) · [模型路由](#-模型路由)
+
+</div>
+
+---
+
+## 🇨🇳 中文
+
+> ### 🚀 在哪里用（已实测可用）
+>
+> - **TryAllAPI 统一入口**：<https://tryallapi.com/> （OpenAI 兼容，`https://tryallapi.com/v1`；国内节点 `https://api.tryallapi.com/v1`）
+> - **278 模型实测汇总**：<https://xianyu110.github.io/tryallapi-hub/> ｜ [全部语音/音视频模型索引](https://xianyu110.github.io/tryallapi-hub/#全模型索引)
+> - **语音模型速查表**：[references/models.md](references/models.md)
+
+2026 年 12 月是实时语音模型集中爆发的一个月：全双工「边听边看边说」、多语言任务型电话助手、长音频转写同时刷新榜单。本仓库把「做一个能上线的语音 Agent」拆成 **12 个可单独安装的 Agent Skill**，每个 skill 明确触发条件、模型路由、工作流、验收清单与合规边界。
+
+### ⚡ 一行安装
+
+```bash
+npx skills add xianyu110/voice-agent-skills
+```
+
+或手动安装：
+
+```bash
+git clone https://github.com/xianyu110/voice-agent-skills.git
+mkdir -p ~/.claude/skills && cp -r voice-agent-skills/skills/* ~/.claude/skills/
+# Codex: ~/.codex/skills/   Cursor: .cursor/skills/
+```
+
+### Skills 列表
+
+| # | Skill | 解决什么问题 |
+|---|---|---|
+| 1 | [`full-duplex-dialogue`](skills/full-duplex-dialogue/SKILL.md) | 全双工对话、区分附和与打断、状态机 |
+| 2 | [`ivr-customer-service`](skills/ivr-customer-service/SKILL.md) | 电话 IVR、退款/改签闭环、转人工 |
+| 3 | [`appointment-booking`](skills/appointment-booking/SKILL.md) | 语音预约、时间歧义、冲突检测 |
+| 4 | [`multilingual-dubbing`](skills/multilingual-dubbing/SKILL.md) | 多语言配音、术语表、时长对齐 |
+| 5 | [`meeting-transcription`](skills/meeting-transcription/SKILL.md) | 会议转写、说话人分离、带时间码纪要 |
+| 6 | [`voice-cloning-consent`](skills/voice-cloning-consent/SKILL.md) | 音色设计、声音授权与留痕 |
+| 7 | [`tts-batch-production`](skills/tts-batch-production/SKILL.md) | 批量 TTS、断点续跑、预算上限与字幕 |
+| 8 | [`voice-qa-evaluation`](skills/voice-qa-evaluation/SKILL.md) | 语音 Agent 质检、rubric 与回归测试 |
+| 9 | [`realtime-tool-calling`](skills/realtime-tool-calling/SKILL.md) | 实时语音工具调用、幂等与状态机 |
+| 10 | [`audio-preprocessing`](skills/audio-preprocessing/SKILL.md) | 降噪、切分、响度归一、时间码映射 |
+| 11 | [`voice-avatar-lipsync`](skills/voice-avatar-lipsync/SKILL.md) | 数字人口播、分镜表与音画同步 |
+| 12 | [`voice-error-recovery`](skills/voice-error-recovery/SKILL.md) | 断网/超时/熔断与成本控制 |
+
+### 模型路由
+
+- 实时对话编排：[`qwen3.8-omni-flash-realtime`](https://xianyu110.github.io/tryallapi-hub/models/qwen3.8-omni-flash-realtime.html)（端点 `realtime`）
+- TTS：[`eleven_v4_turbo`](https://xianyu110.github.io/tryallapi-hub/models/eleven_v4_turbo.html) · [`eleven_flash_v2_5`](https://xianyu110.github.io/tryallapi-hub/models/eleven_flash_v2_5.html) · [`gemini-3.8-flash-tts`](https://xianyu110.github.io/tryallapi-hub/models/gemini-3.8-flash-tts.html) · [`speech-2.8-hd`](https://xianyu110.github.io/tryallapi-hub/models/speech-2.8-hd.html)
+- STT：[`scribe_v3`](https://xianyu110.github.io/tryallapi-hub/models/scribe_v3.html) · [`scribe_v2`](https://xianyu110.github.io/tryallapi-hub/models/scribe_v2.html)
+- 音色设计：[`MiniMax-Voice-Design`](https://xianyu110.github.io/tryallapi-hub/models/MiniMax-Voice-Design.html)
+- 任务编排与质检：[`gemini-helium`](https://xianyu110.github.io/tryallapi-hub/models/gemini-helium.html)
+
+### 快速检查可用端点
+
+```bash
+export TRYALLAPI_KEY="你的密钥"
+python scripts/voice_client.py --list-models
+```
+
+> 音频/实时模型多使用专用端点（Text to speech / Speech to text / realtime / Async speech），请以各模型实测专页列出的支持端点为准，不要默认套用 chat completions。
+
+### 实测入口 / TryAllAPI
+
+- 📊 [278 模型实测汇总站（含价格、分组倍率、支持端点）](https://xianyu110.github.io/tryallapi-hub/)
+- 🔎 [qwen3.8-omni-flash-realtime 实测专页](https://xianyu110.github.io/tryallapi-hub/models/qwen3.8-omni-flash-realtime.html)
+- 🔎 [scribe_v3 实测专页](https://xianyu110.github.io/tryallapi-hub/models/scribe_v3.html)
+- 🔎 [eleven_v4_turbo 实测专页](https://xianyu110.github.io/tryallapi-hub/models/eleven_v4_turbo.html)
+- 🌐 [TryAllAPI 模型广场](https://tryallapi.com/pricing)
+
+### 联系与免责
+
+非官方社区整理，与 Google / OpenAI / ElevenLabs / MiniMax / 阿里等模型厂商无关。请勿上传未授权录音或提交真实 API Key；反馈请用 [GitHub Issue 联系表单](https://github.com/xianyu110/voice-agent-skills/issues/new?template=contact.yml)。
+
+---
+
+## 🇬🇧 English
+
+12 installable Agent Skills for building production voice agents: full-duplex dialogue, task-oriented IVR, booking, dubbing, transcription, voice cloning consent, batch TTS, QA evaluation, realtime tool calling, audio preprocessing, avatar lipsync, and error recovery.
+
+- **Install**: `npx skills add xianyu110/voice-agent-skills`
+- **Verified model hub**: [278-model hub](https://xianyu110.github.io/tryallapi-hub/) · [voice model routing](references/models.md) · `https://tryallapi.com/v1`
+- **Contact**: [GitHub Issue form](https://github.com/xianyu110/voice-agent-skills/issues/new?template=contact.yml) (no email, no API keys).

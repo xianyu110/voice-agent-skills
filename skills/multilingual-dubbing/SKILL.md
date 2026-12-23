@@ -1,1 +1,42 @@
-LS0tCm5hbWU6IG11bHRpbGluZ3VhbC1kdWJiaW5nCmRlc2NyaXB0aW9uOiDlpJror63oqIDphY3pn7PkuI7lj6Pmkq3mnKzlnLDljJbvvJror63msJTkuIDoh7TjgIHor63pgJ/lr7npvZDjgIHmnK/or63ooajkuI7ml7bplb/mjqfliLbjgIIKLS0tCgojIG11bHRpbGluZ3VhbC1kdWJiaW5nCgo+IOWkmuivreiogOmFjemfs+S4juWPo+aSreacrOWcsOWMlu+8muivreawlOS4gOiHtOOAgeivremAn+Wvuem9kOOAgeacr+ivreihqOS4juaXtumVv+aOp+WItuOAggoKIyMg5L2V5pe26Kem5Y+RCgrnlKjmiLfopoHmioror77nqIsv5bm/5ZGKL+efreinhumikemFjemfs+aIkOWkmuivreenjeaXtuS9v+eUqOOAggoKIyMg5qih5Z6L6Lev55SxCgotIOmmlumAie+8mltlbGV2ZW5fdjRfdHVyYm9dKGh0dHBzOi8veGlhbnl1MTEwLmdpdGh1Yi5pby90cnlhbGxhcGktaHViL21vZGVscy9lbGV2ZW5fdjRfdHVyYm8uaHRtbCnjgIFbc3BlZWNoLTIuOC1oZF0oaHR0cHM6Ly94aWFueXUxMTAuZ2l0aHViLmlvL3RyeWFsbGFwaS1odWIvbW9kZWxzL3NwZWVjaC0yLjgtaGQuaHRtbCkKLSBCYXNlIFVSTO+8mmBodHRwczovL3RyeWFsbGFwaS5jb20vdjFg77yI5Zu95YaF6IqC54K5IGBodHRwczovL2FwaS50cnlhbGxhcGkuY29tL3YxYO+8iQotIOiuoei0ueWPo+W+hO+8muWunumZheaJo+i0uSA9IGB1bml0X3ByaWNlYCDDlyDku6TniYzliIbnu4TlgI3njofvvIzor6bop4HlkITmqKHlnovlrp7mtYvkuJPpobXvvJvpn7PpopEv5a6e5pe257G75qih5Z6L5aSa5L2/55So5LiT55So56uv54K577yIVGV4dCB0byBzcGVlY2ggLyBTcGVlY2ggdG8gdGV4dCAvIHJlYWx0aW1lIC8gQXN5bmMgc3BlZWNo77yJ77yMKirosIPnlKjliY3liqHlv4XmoLjlr7nmqKHlnovkuJPpobXliJflh7rnmoTmlK/mjIHnq6/ngrkqKu+8jOS4jeimgem7mOiupOWll+eUqCBgL3YxL2NoYXQvY29tcGxldGlvbnNg44CCCgojIyDlt6XkvZzmtYEKCjEuIOWFiOWBmuaWh+acrOacrOWcsOWMluS4juacr+ivreihqO+8jOS/neeVmeWTgeeJjOWQjeOAgeaVsOWtl+S4juS4k+acieWQjeivjQoyLiDmjInnm67moIfml7bplb/kvLDnrpflrZfmlbDkuI7or63pgJ/vvIzmjqfliLbmr4/or63np43niYfmrrXplb/luqYKMy4g55SoIGBlbGV2ZW5fdjRfdHVyYm9gIOeUn+aIkOS4u+ivreenje+8jGBzcGVlY2gtMi44LWhkYCAvIGBzcGVlY2gtMi44LXR1cmJvYCDlgZrmibnph4/lpIfpgIkKNC4g5oq95qC35qC45a+56Z+z6Imy5LiA6Ie05oCn44CB6YeN6Z+z5LiO6Z2Z6Z+z5q6177yM5YaN5om56YeP5a+85Ye6CgojIyDpqozmlLbmuIXljZUKCi0gWyBdIOacieacr+ivreihqOS4jumVv+W6puS8sOeulwotIFsgXSDmnInpn7PoibLkuIDoh7TmgKfmir3mo4AKLSBbIF0g6L6T5Ye65YiG54mH5LiO5a+56b2Q5riF5Y2VCgojIyDovrnnlYzkuI7lkIjop4QKCi0g6Leo6K+t56eN6Z+z6Imy5YWL6ZqG6ZyA5Y+W5b6X5aOw6Z+z5p2D5Yip5Lq65o6I5p2DCi0g5bm/5ZGKL+WMu+eWly/ph5Hono3nsbvlj6Pmkq3pnIDkurrlt6XlpI3moLjlkIjop4Tooajov7AKCiMjIOekuuS+i+aMh+S7pAoKYGBgdGV4dArmiorov5nmnaEgNDUg56eS5Lit5paH5Lqn5ZOB5Y+j5pKt6L2s5oiQ6Iux5paH44CB5pel5paH44CB6KW/54+t54mZ5paH5LiJ54mI6YWN6Z+z6ISa5pys77yM57uZ5Ye65pe26ZW/5LiO5pyv6K+t6KGo44CCCmBgYAo=
+---
+name: multilingual-dubbing
+description: 多语言配音与口播本地化：语气一致、语速对齐、术语表与时长控制。
+---
+
+# multilingual-dubbing
+
+> 多语言配音与口播本地化：语气一致、语速对齐、术语表与时长控制。
+
+## 何时触发
+
+用户要把课程/广告/短视频配音成多语种时使用。
+
+## 模型路由
+
+- 首选：[eleven_v4_turbo](https://xianyu110.github.io/tryallapi-hub/models/eleven_v4_turbo.html)、[speech-2.8-hd](https://xianyu110.github.io/tryallapi-hub/models/speech-2.8-hd.html)
+- Base URL：`https://tryallapi.com/v1`（国内节点 `https://api.tryallapi.com/v1`）
+- 计费口径：实际扣费 = `unit_price` × 令牌分组倍率，详见各模型实测专页；音频/实时类模型多使用专用端点（Text to speech / Speech to text / realtime / Async speech），**调用前务必核对模型专页列出的支持端点**，不要默认套用 `/v1/chat/completions`。
+
+## 工作流
+
+1. 先做文本本地化与术语表，保留品牌名、数字与专有名词
+2. 按目标时长估算字数与语速，控制每语种片段长度
+3. 用 `eleven_v4_turbo` 生成主语种，`speech-2.8-hd` / `speech-2.8-turbo` 做批量备选
+4. 抽样核对音色一致性、重音与静音段，再批量导出
+
+## 验收清单
+
+- [ ] 有术语表与长度估算
+- [ ] 有音色一致性抽检
+- [ ] 输出分片与对齐清单
+
+## 边界与合规
+
+- 跨语种音色克隆需取得声音权利人授权
+- 广告/医疗/金融类口播需人工复核合规表述
+
+## 示例指令
+
+```text
+把这条 45 秒中文产品口播转成英文、日文、西班牙文三版配音脚本，给出时长与术语表。
+```

@@ -1,1 +1,42 @@
-LS0tCm5hbWU6IGF1ZGlvLXByZXByb2Nlc3NpbmcKZGVzY3JpcHRpb246IOmfs+mikemihOWkhOeQhua1geawtOe6v++8mumZjeWZquOAgeWIh+WIhuOAgeWTjeW6puW9kuS4gOS4juagvOW8j+i9rOaNouOAggotLS0KCiMgYXVkaW8tcHJlcHJvY2Vzc2luZwoKPiDpn7PpopHpooTlpITnkIbmtYHmsLTnur/vvJrpmY3lmarjgIHliIfliIbjgIHlk43luqblvZLkuIDkuI7moLzlvI/ovazmjaLjgIIKCiMjIOS9leaXtuinpuWPkQoK55So5oi35ou/5Yiw5p2C5Lmx5b2V6Z+z44CB6ZyA6KaB5YeG5aSH6L2s5YaZ5oiWIFRUUyDovpPlhaXntKDmnZDml7bkvb/nlKjjgIIKCiMjIOaooeWei+i3r+eUsQoKLSDpppbpgInvvJpbc2NyaWJlX3YzXShodHRwczovL3hpYW55dTExMC5naXRodWIuaW8vdHJ5YWxsYXBpLWh1Yi9tb2RlbHMvc2NyaWJlX3YzLmh0bWwpCi0gQmFzZSBVUkzvvJpgaHR0cHM6Ly90cnlhbGxhcGkuY29tL3YxYO+8iOWbveWGheiKgueCuSBgaHR0cHM6Ly9hcGkudHJ5YWxsYXBpLmNvbS92MWDvvIkKLSDorqHotLnlj6PlvoTvvJrlrp7pmYXmiaPotLkgPSBgdW5pdF9wcmljZWAgw5cg5Luk54mM5YiG57uE5YCN546H77yM6K+m6KeB5ZCE5qih5Z6L5a6e5rWL5LiT6aG177yb6Z+z6aKRL+WunuaXtuexu+aooeWei+WkmuS9v+eUqOS4k+eUqOerr+eCue+8iFRleHQgdG8gc3BlZWNoIC8gU3BlZWNoIHRvIHRleHQgLyByZWFsdGltZSAvIEFzeW5jIHNwZWVjaO+8ie+8jCoq6LCD55So5YmN5Yqh5b+F5qC45a+55qih5Z6L5LiT6aG15YiX5Ye655qE5pSv5oyB56uv54K5KirvvIzkuI3opoHpu5jorqTlpZfnlKggYC92MS9jaGF0L2NvbXBsZXRpb25zYOOAggoKIyMg5bel5L2c5rWBCgoxLiDnlKggZmZwcm9iZSDmo4Dmn6Xph4fmoLfnjofjgIHlo7DpgZPjgIHml7bplb/kuI7nvJbnoIHvvIzlhYjlpIfku73ljp/lp4vmlofku7YKMi4g5oyJ6Z2Z6Z+z5qOA5rWL5YiH5YiG6ZW/6Z+z6aKR77yM5Y676Zmk6aaW5bC+6Z2Z6Z+z77yM5b+F6KaB5pe25YGa6ZmN5Zmq5LiO5ZON5bqm5b2S5LiACjMuIOe7n+S4gOi9rOaIkOebruagh+agvOW8j++8iOWmgiAxNmtIeiDljZXlo7DpgZMgV0FWIC8gTVAz77yJ77yM6K6w5b2V5YiH5YiG5pig5bCE6KGoCjQuIOaKiuWIhueJh+S6pOe7mSBgc2NyaWJlX3YzYCDmiJYgVFRTIOa1geawtOe6v++8jOW5tuS/neeVmeaXtumXtOeggeWBj+enuwoKIyMg6aqM5pS25riF5Y2VCgotIFsgXSDljp/lp4vmlofku7bmnKropobnm5YKLSBbIF0g5pyJ5YiG54mH5LiO5pe26Ze056CB5YGP56e76KGoCi0gWyBdIOagvOW8j+S4juWTjeW6puespuWQiOebruagh+imgeaxggoKIyMg6L6555WM5LiO5ZCI6KeECgotIOS4jeimgeeUqOacieaNn+i9rOeggeWPjeWkjeimhuebluWOn+aWh+S7tgotIOWIh+WIhuWQjumcgOaKveWQrOi+ueeVjO+8jOmBv+WFjeWIh+aWreWFs+mUruivjQoKIyMg56S65L6L5oyH5LukCgpgYGB0ZXh0CuaKiuS4gOautSAyIOWwj+aXtuOAgeW4puiDjOaZr+WZquWjsOeahOmXqOW6l+W9lemfs+WIh+WIhuaIkCA1IOWIhumSn+eJh+auteW5tui+k+WHuuaXtumXtOeggeaYoOWwhOihqOOAggpgYGAK
+---
+name: audio-preprocessing
+description: 音频预处理流水线：降噪、切分、响度归一与格式转换。
+---
+
+# audio-preprocessing
+
+> 音频预处理流水线：降噪、切分、响度归一与格式转换。
+
+## 何时触发
+
+用户拿到杂乱录音、需要准备转写或 TTS 输入素材时使用。
+
+## 模型路由
+
+- 首选：[scribe_v3](https://xianyu110.github.io/tryallapi-hub/models/scribe_v3.html)
+- Base URL：`https://tryallapi.com/v1`（国内节点 `https://api.tryallapi.com/v1`）
+- 计费口径：实际扣费 = `unit_price` × 令牌分组倍率，详见各模型实测专页；音频/实时类模型多使用专用端点（Text to speech / Speech to text / realtime / Async speech），**调用前务必核对模型专页列出的支持端点**，不要默认套用 `/v1/chat/completions`。
+
+## 工作流
+
+1. 用 ffprobe 检查采样率、声道、时长与编码，先备份原始文件
+2. 按静音检测切分长音频，去除首尾静音，必要时做降噪与响度归一
+3. 统一转成目标格式（如 16kHz 单声道 WAV / MP3），记录切分映射表
+4. 把分片交给 `scribe_v3` 或 TTS 流水线，并保留时间码偏移
+
+## 验收清单
+
+- [ ] 原始文件未覆盖
+- [ ] 有分片与时间码偏移表
+- [ ] 格式与响度符合目标要求
+
+## 边界与合规
+
+- 不要用有损转码反复覆盖原文件
+- 切分后需抽听边界，避免切断关键词
+
+## 示例指令
+
+```text
+把一段 2 小时、带背景噪声的门店录音切分成 5 分钟片段并输出时间码映射表。
+```
