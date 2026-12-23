@@ -1,0 +1,80 @@
+{
+  "repo": "xianyu110/voice-agent-skills",
+  "section_title": "同类仓库",
+  "max_results": 30,
+  "readme_rows": 20,
+  "per_query": 15,
+  "min_stars": 20,
+  "max_age_days": 365,
+  "search_delay_seconds": 2.0,
+  "queries": [
+    "voice agent in:name,description",
+    "voice ai in:name,description",
+    "realtime voice in:name,description",
+    "voice agent skills in:name,description,readme",
+    "speech agent in:name,description",
+    "voice-ai in:name,description"
+  ],
+  "seeds": [
+    "livekit/agents",
+    "pipecat-ai/pipecat",
+    "huggingface/speech-to-speech",
+    "TEN-framework/ten-framework",
+    "moonshine-ai/moonshine",
+    "KoljaB/RealtimeSTT",
+    "KoljaB/RealtimeVoiceChat",
+    "dograh-hq/dograh",
+    "QwenAudio/qwen-audio-agent",
+    "akdeb/ElatoAI",
+    "cactus-compute/cactus"
+  ],
+  "strong_keywords": [
+    "voice",
+    "speech",
+    "tts",
+    "asr",
+    "transcri",
+    "whisper",
+    "audio",
+    "talk",
+    "realtime",
+    "ivr",
+    "dialog",
+    "s2s"
+  ],
+  "include_keywords": [
+    "voice",
+    "speech",
+    "tts",
+    "asr",
+    "transcri",
+    "realtime",
+    "audio",
+    "whisper",
+    "phone",
+    "call",
+    "ivr",
+    "dialog"
+  ],
+  "exclude_keywords": [
+    "music",
+    "song",
+    "singing",
+    "karaoke",
+    "discord",
+    "gaming",
+    "fortnite",
+    "voice changer",
+    "anime",
+    "vtuber",
+    "tiktok",
+    "douyin",
+    "academic",
+    "humanizer",
+    "warcraft",
+    "openai-agents"
+  ],
+  "exclude_owners": [
+    "xianyu110"
+  ]
+}
