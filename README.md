@@ -90,10 +90,10 @@ python scripts/voice_client.py --list-models
 
 | 仓库 | 星标 | 语言 | 简介 |
 | --- | ---: | --- | --- |
-| [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | 134,537 | Python | VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice desig… |
+| [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | 134,538 | Python | VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice desig… |
 | [jamiepine/voicebox](https://github.com/jamiepine/voicebox) | 63,495 | Python | The open-source AI voice studio. Clone, dictate, create. |
 | [microsoft/VibeVoice](https://github.com/microsoft/VibeVoice) | 57,899 | Python | Open-Source Frontier Voice AI |
-| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 41,231 | Python | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for mac… |
+| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 41,233 | Python | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for mac… |
 | [pipecat-ai/pipecat](https://github.com/pipecat-ai/pipecat) | 18,121 | Python | Open Source framework for voice agents, multimodal apps, and realtime AI. Maintained by Daily a… |
 | [livekit/agents](https://github.com/livekit/agents) | 16,007 | Python | A framework for building realtime voice AI agents 🤖🎙️📹 |
 | [cactus-compute/cactus](https://github.com/cactus-compute/cactus) | 15,619 | Python | Sub-50mb agentic, voice and vision intelligence for consumer devices. |

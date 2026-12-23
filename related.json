@@ -1,13 +1,13 @@
 {
   "repo": "xianyu110/voice-agent-skills",
-  "updated_at": "2026-12-23T14:57:34Z",
+  "updated_at": "2026-12-23T15:01:13Z",
   "count": 30,
-  "total_stars": 467330,
+  "total_stars": 467335,
   "repos": [
     {
       "full_name": "debpalash/VoiceStudio",
       "html_url": "https://github.com/debpalash/VoiceStudio",
-      "stars": 134537,
+      "stars": 134538,
       "language": "Python",
       "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
       "topics": [
@@ -63,7 +63,7 @@
     {
       "full_name": "walidboulanouar/freefall",
       "html_url": "https://github.com/walidboulanouar/freefall",
-      "stars": 41231,
+      "stars": 41233,
       "language": "Python",
       "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "topics": [
@@ -463,7 +463,7 @@
     {
       "full_name": "qybaihe/skyphone",
       "html_url": "https://github.com/qybaihe/skyphone",
-      "stars": 935,
+      "stars": 936,
       "language": "Rust",
       "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
       "topics": [
@@ -488,7 +488,7 @@
     {
       "full_name": "adventists-ai/sophon-realtime",
       "html_url": "https://github.com/adventists-ai/sophon-realtime",
-      "stars": 899,
+      "stars": 900,
       "language": "Python",
       "description": "Open full-duplex voice models that hear your tone and speak with one. One GPU with vLLM-Omni, or fully offline on a Mac with MLX. Zero-shot voice cloning, OpenAI Realtime / GPT-Live compatible, free hosted API trial. Apache-2.0.",
       "topics": [
