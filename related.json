@@ -1,13 +1,13 @@
 {
   "repo": "xianyu110/voice-agent-skills",
-  "updated_at": "2026-12-25T07:05:36Z",
+  "updated_at": "2026-12-26T06:47:56Z",
   "count": 29,
-  "total_stars": 470155,
+  "total_stars": 471679,
   "repos": [
     {
       "full_name": "debpalash/VoiceStudio",
       "html_url": "https://github.com/debpalash/VoiceStudio",
-      "stars": 135353,
+      "stars": 135751,
       "language": "Python",
       "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
       "topics": [
@@ -31,12 +31,12 @@
         "voicestudio",
         "workflow"
       ],
-      "pushed_at": "2026-12-25"
+      "pushed_at": "2026-12-26"
     },
     {
       "full_name": "jamiepine/voicebox",
       "html_url": "https://github.com/jamiepine/voicebox",
-      "stars": 63674,
+      "stars": 63746,
       "language": "Python",
       "description": "The open-source AI voice studio. Clone, dictate, create.",
       "topics": [
@@ -54,7 +54,7 @@
     {
       "full_name": "microsoft/VibeVoice",
       "html_url": "https://github.com/microsoft/VibeVoice",
-      "stars": 57906,
+      "stars": 57912,
       "language": "Python",
       "description": "Open-Source Frontier Voice AI",
       "topics": [],
@@ -63,7 +63,7 @@
     {
       "full_name": "walidboulanouar/freefall",
       "html_url": "https://github.com/walidboulanouar/freefall",
-      "stars": 43001,
+      "stars": 43838,
       "language": "Python",
       "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "topics": [
@@ -91,7 +91,7 @@
     {
       "full_name": "pipecat-ai/pipecat",
       "html_url": "https://github.com/pipecat-ai/pipecat",
-      "stars": 18164,
+      "stars": 18186,
       "language": "Python",
       "description": "Open Source framework for voice agents, multimodal apps, and realtime AI. Maintained by Daily and the community.",
       "topics": [
@@ -107,7 +107,7 @@
     {
       "full_name": "livekit/agents",
       "html_url": "https://github.com/livekit/agents",
-      "stars": 16030,
+      "stars": 16046,
       "language": "Python",
       "description": "A framework for building realtime voice AI agents 🤖🎙️📹",
       "topics": [
@@ -118,12 +118,12 @@
         "video",
         "voice"
       ],
-      "pushed_at": "2026-12-25"
+      "pushed_at": "2026-12-26"
     },
     {
       "full_name": "cactus-compute/cactus",
       "html_url": "https://github.com/cactus-compute/cactus",
-      "stars": 15635,
+      "stars": 15640,
       "language": "Python",
       "description": "Sub-50mb agentic, voice and vision intelligence for consumer devices.",
       "topics": [
@@ -141,7 +141,7 @@
     {
       "full_name": "huggingface/speech-to-speech",
       "html_url": "https://github.com/huggingface/speech-to-speech",
-      "stars": 14006,
+      "stars": 14015,
       "language": "Python",
       "description": "Build voice agents with open-source models",
       "topics": [
@@ -160,7 +160,7 @@
     {
       "full_name": "altic-dev/FluidVoice",
       "html_url": "https://github.com/altic-dev/FluidVoice",
-      "stars": 13781,
+      "stars": 13798,
       "language": "Swift",
       "description": "Fastest and only macOS Dictation app with most accurate on-device STT and custom trained AI cleanup model. Windows, iOS, Android, Linux - Beta ready! A local Wispr Flow alternative. Follow https://x.com/fluidvoiceapp for more",
       "topics": [
@@ -171,12 +171,12 @@
         "macos",
         "swift"
       ],
-      "pushed_at": "2026-12-25"
+      "pushed_at": "2026-12-26"
     },
     {
       "full_name": "moonshine-ai/moonshine",
       "html_url": "https://github.com/moonshine-ai/moonshine",
-      "stars": 11774,
+      "stars": 11779,
       "language": "C++",
       "description": "Very low latency speech to text, intent recognition, and text to speech, for building voice agents and interfaces",
       "topics": [
@@ -191,7 +191,7 @@
     {
       "full_name": "TEN-framework/ten-framework",
       "html_url": "https://github.com/TEN-framework/ten-framework",
-      "stars": 11285,
+      "stars": 11286,
       "language": "Python",
       "description": "Open-source framework for conversational voice AI agents",
       "topics": [
@@ -206,7 +206,7 @@
     {
       "full_name": "KoljaB/RealtimeSTT",
       "html_url": "https://github.com/KoljaB/RealtimeSTT",
-      "stars": 10297,
+      "stars": 10298,
       "language": "Python",
       "description": "A robust, efficient, low-latency speech-to-text library with advanced voice activity detection, wake word activation and instant transcription.",
       "topics": [
@@ -236,12 +236,12 @@
         "vision-ai",
         "voice-ai"
       ],
-      "pushed_at": "2026-12-25"
+      "pushed_at": "2026-12-26"
     },
     {
       "full_name": "dograh-hq/dograh",
       "html_url": "https://github.com/dograh-hq/dograh",
-      "stars": 6463,
+      "stars": 6470,
       "language": "Python",
       "description": "Open source voice AI platform. Self-hosted alternative to Vapi and Retell. On Prem, BYOK across  Speech to Speech or LLM/STT/TTS, with a visual workflow builder, MCP native and telephony support.",
       "topics": [
@@ -266,12 +266,12 @@
         "voice-agents",
         "voice-ai-platform"
       ],
-      "pushed_at": "2026-12-24"
+      "pushed_at": "2026-12-26"
     },
     {
       "full_name": "buxuku/SmartSub",
       "html_url": "https://github.com/buxuku/SmartSub",
-      "stars": 6426,
+      "stars": 6435,
       "language": "TypeScript",
       "description": "视频转字幕、字幕翻译、AI 配音与声音克隆、字幕烧录——免费开源的一站式桌面工具。基于 Whisper / FunASR 等本地模型离线语音转文字，批量处理 + 全平台 GPU 加速，跨 Windows / macOS / Linux。Free, open-source desktop app to generate, translate, dub & burn video subtitles — local Whisper speech-to-text, AI dubbing & voice cloning, offline, GPU-accelerated.",
       "topics": [
@@ -293,7 +293,7 @@
     {
       "full_name": "usemoss/moss",
       "html_url": "https://github.com/usemoss/moss",
-      "stars": 6407,
+      "stars": 6402,
       "language": "Python",
       "description": "Low-latency LLM inference with built-in retrieval for voice, web, and long-running agents. Python, TypeScript, and an OpenAI-compatible API.",
       "topics": [
@@ -310,7 +310,7 @@
     {
       "full_name": "liuzhao1225/YouDub-Desktop",
       "html_url": "https://github.com/liuzhao1225/YouDub-Desktop",
-      "stars": 6042,
+      "stars": 6045,
       "language": "TypeScript",
       "description": "Open-source AI video localization and dubbing for YouTube/Bilibili: speech recognition, subtitle translation, voice cloning, audio mixing and rendering. 开源 AI 视频翻译配音工具。",
       "topics": [
@@ -340,7 +340,7 @@
     {
       "full_name": "ysharma3501/LuxTTS",
       "html_url": "https://github.com/ysharma3501/LuxTTS",
-      "stars": 5884,
+      "stars": 5888,
       "language": "Python",
       "description": "A high-quality rapid TTS voice cloning model that reaches speeds of 150x realtime.",
       "topics": [],
@@ -349,7 +349,7 @@
     {
       "full_name": "Anil-matcha/open-skydive",
       "html_url": "https://github.com/Anil-matcha/open-skydive",
-      "stars": 4862,
+      "stars": 4899,
       "language": "Python",
       "description": "Open-source voice-and-screen agent. Say it, your Mac does it.",
       "topics": [
@@ -379,7 +379,7 @@
     {
       "full_name": "KoljaB/RealtimeVoiceChat",
       "html_url": "https://github.com/KoljaB/RealtimeVoiceChat",
-      "stars": 3892,
+      "stars": 3896,
       "language": "Python",
       "description": "Have a natural, spoken conversation with AI!",
       "topics": [],
@@ -388,7 +388,7 @@
     {
       "full_name": "QwenAudio/qwen-audio-agent",
       "html_url": "https://github.com/QwenAudio/qwen-audio-agent",
-      "stars": 3432,
+      "stars": 3437,
       "language": "JavaScript",
       "description": "A realtime voice runtime that keeps Agents talking, working, and present.  Real-time Voice Runtime for AI Agents",
       "topics": [
@@ -406,12 +406,12 @@
         "voice-ai",
         "voice-chat"
       ],
-      "pushed_at": "2026-12-23"
+      "pushed_at": "2026-12-26"
     },
     {
       "full_name": "akdeb/ElatoAI",
       "html_url": "https://github.com/akdeb/ElatoAI",
-      "stars": 2146,
+      "stars": 2147,
       "language": "TypeScript",
       "description": "Realtime Voice AI with 100+ Models on Arduino ESP32 with Secure Websockets & Edge Functions for AI Toys, Desk Companions and Devices",
       "topics": [
@@ -438,18 +438,9 @@
       "pushed_at": "2026-11-23"
     },
     {
-      "full_name": "neural-maze/realtime-phone-agents-course",
-      "html_url": "https://github.com/neural-maze/realtime-phone-agents-course",
-      "stars": 1128,
-      "language": "Python",
-      "description": "Build realtime AI voice agents using FastRTC for low-latency streaming, Superlinked for vector search, Twilio for live phone calls, and Runpod for scalable GPU deployment.",
-      "topics": [],
-      "pushed_at": "2026-01-10"
-    },
-    {
       "full_name": "qybaihe/skyphone",
       "html_url": "https://github.com/qybaihe/skyphone",
-      "stars": 1108,
+      "stars": 1166,
       "language": "Rust",
       "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
       "topics": [
@@ -472,6 +463,15 @@
       "pushed_at": "2026-12-25"
     },
     {
+      "full_name": "neural-maze/realtime-phone-agents-course",
+      "html_url": "https://github.com/neural-maze/realtime-phone-agents-course",
+      "stars": 1130,
+      "language": "Python",
+      "description": "Build realtime AI voice agents using FastRTC for low-latency streaming, Superlinked for vector search, Twilio for live phone calls, and Runpod for scalable GPU deployment.",
+      "topics": [],
+      "pushed_at": "2026-01-10"
+    },
+    {
       "full_name": "alesaccoia/VoiceStreamAI",
       "html_url": "https://github.com/alesaccoia/VoiceStreamAI",
       "stars": 962,
@@ -488,7 +488,7 @@
     {
       "full_name": "adventists-ai/sophon-realtime",
       "html_url": "https://github.com/adventists-ai/sophon-realtime",
-      "stars": 904,
+      "stars": 913,
       "language": "Python",
       "description": "Open full-duplex voice models that hear your tone and speak with one. One GPU with vLLM-Omni, or fully offline on a Mac with MLX. Zero-shot voice cloning, OpenAI Realtime / GPT-Live compatible, free hosted API trial. Apache-2.0.",
       "topics": [
@@ -535,7 +535,7 @@
     {
       "full_name": "katipally/openlive",
       "html_url": "https://github.com/katipally/openlive",
-      "stars": 458,
+      "stars": 459,
       "language": "TypeScript",
       "description": "Opensource, on-device voice + vision layer for AI agents. Bring any model or coding agent; the whole speech loop (VAD, STT, TTS, barge-in) runs locally. An open alternative to ElevenLabs Agents, Gemini Live, and OpenAI Realtime.",
       "topics": [
@@ -586,7 +586,7 @@
         "voice-ai-agents",
         "voice-ai-platform"
       ],
-      "pushed_at": "2026-12-24"
+      "pushed_at": "2026-12-25"
     }
   ]
 }
