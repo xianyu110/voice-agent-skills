@@ -86,30 +86,30 @@ python scripts/voice_client.py --list-models
 <!-- RELATED:START -->
 ## 🔭 同类仓库（每日自动更新）
 
-> 由 GitHub Actions 每天检索 GitHub 同类公开仓库（命中关键词：voice, speech, tts, asr, transcri, realtime），按星标排序自动更新；最近更新：**2027-01-01**。完整 30 个仓库数据见 [`related.json`](related.json)。
+> 由 GitHub Actions 每天检索 GitHub 同类公开仓库（命中关键词：voice, speech, tts, asr, transcri, realtime），按星标排序自动更新；最近更新：**2027-01-02**。完整 30 个仓库数据见 [`related.json`](related.json)。
 
 | 仓库 | 星标 | 语言 | 简介 |
 | --- | ---: | --- | --- |
-| [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | 138,993 | Python | VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice desig… |
-| [jamiepine/voicebox](https://github.com/jamiepine/voicebox) | 64,240 | Python | The open-source AI voice studio. Clone, dictate, create. |
-| [microsoft/VibeVoice](https://github.com/microsoft/VibeVoice) | 57,996 | Python | Open-Source Frontier Voice AI |
-| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 48,408 | Python | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for mac… |
-| [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) | 35,533 | C++ | XiaoZhi AI · Real-time voice & multimodal AI interaction system for smart hardware — open-sourc… |
-| [pipecat-ai/pipecat](https://github.com/pipecat-ai/pipecat) | 18,334 | Python | Open Source framework for voice agents, multimodal apps, and realtime AI. Maintained by Daily a… |
-| [livekit/agents](https://github.com/livekit/agents) | 16,147 | Python | A framework for building realtime voice AI agents 🤖🎙️📹 |
-| [cactus-compute/cactus](https://github.com/cactus-compute/cactus) | 15,750 | Python | Sub-50mb agentic, voice and vision intelligence for consumer devices. |
-| [huggingface/speech-to-speech](https://github.com/huggingface/speech-to-speech) | 14,406 | Python | Build voice agents with open-source models |
-| [altic-dev/FluidVoice](https://github.com/altic-dev/FluidVoice) | 13,946 | Swift | Fastest and only macOS Dictation app with most accurate on-device STT and custom trained AI cle… |
-| [moonshine-ai/moonshine](https://github.com/moonshine-ai/moonshine) | 11,810 | C++ | Very low latency speech to text, intent recognition, and text to speech, for building voice age… |
-| [TEN-framework/ten-framework](https://github.com/TEN-framework/ten-framework) | 11,302 | Python | Open-source framework for conversational voice AI agents |
-| [KoljaB/RealtimeSTT](https://github.com/KoljaB/RealtimeSTT) | 10,305 | Python | A robust, efficient, low-latency speech-to-text library with advanced voice activity detection,… |
-| [GetStream/Agents](https://github.com/GetStream/Agents) | 8,305 | Go | Quickly build text, voice and video agents. Fast, Go based Agent backend with SDKs for every la… |
-| [usemoss/moss](https://github.com/usemoss/moss) | 7,221 | Python | Low-latency LLM inference with built-in retrieval for voice, web, and long-running agents. Pyth… |
-| [codeWithNitish01/OpenUltron](https://github.com/codeWithNitish01/OpenUltron) | 6,597 | Python | Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your… |
-| [dograh-hq/dograh](https://github.com/dograh-hq/dograh) | 6,503 | Python | Open source voice AI platform. Self-hosted alternative to Vapi and Retell. On Prem, BYOK across… |
-| [buxuku/SmartSub](https://github.com/buxuku/SmartSub) | 6,483 | TypeScript | 视频转字幕、字幕翻译、AI 配音与声音克隆、字幕烧录——免费开源的一站式桌面工具。基于 Whisper / FunASR 等本地模型离线语音转文字，批量处理 + 全平台 GPU 加速，跨 W… |
-| [ysharma3501/LuxTTS](https://github.com/ysharma3501/LuxTTS) | 5,926 | Python | A high-quality rapid TTS voice cloning model that reaches speeds of 150x realtime. |
-| [Anil-matcha/open-skydive](https://github.com/Anil-matcha/open-skydive) | 5,087 | Python | Open-source voice-and-screen agent. Say it, your Mac does it. |
+| [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | 139,466 | Python | VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice desig… |
+| [jamiepine/voicebox](https://github.com/jamiepine/voicebox) | 64,330 | Python | The open-source AI voice studio. Clone, dictate, create. |
+| [microsoft/VibeVoice](https://github.com/microsoft/VibeVoice) | 57,997 | Python | Open-Source Frontier Voice AI |
+| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 48,881 | Python | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for mac… |
+| [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) | 35,590 | C++ | XiaoZhi AI · Real-time voice & multimodal AI interaction system for smart hardware — open-sourc… |
+| [pipecat-ai/pipecat](https://github.com/pipecat-ai/pipecat) | 18,363 | Python | Open Source framework for voice agents, multimodal apps, and realtime AI. Maintained by Daily a… |
+| [livekit/agents](https://github.com/livekit/agents) | 16,166 | Python | A framework for building realtime voice AI agents 🤖🎙️📹 |
+| [cactus-compute/cactus](https://github.com/cactus-compute/cactus) | 15,762 | Python | Sub-50mb agentic, voice and vision intelligence for consumer devices. |
+| [huggingface/speech-to-speech](https://github.com/huggingface/speech-to-speech) | 14,893 | Python | Build voice agents with open-source models |
+| [altic-dev/FluidVoice](https://github.com/altic-dev/FluidVoice) | 13,969 | Swift | Fastest and only macOS Dictation app with most accurate on-device STT and custom trained AI cle… |
+| [moonshine-ai/moonshine](https://github.com/moonshine-ai/moonshine) | 11,815 | C++ | Very low latency speech to text, intent recognition, and text to speech, for building voice age… |
+| [TEN-framework/ten-framework](https://github.com/TEN-framework/ten-framework) | 11,305 | Python | Open-source framework for conversational voice AI agents |
+| [KoljaB/RealtimeSTT](https://github.com/KoljaB/RealtimeSTT) | 10,306 | Python | A robust, efficient, low-latency speech-to-text library with advanced voice activity detection,… |
+| [GetStream/Agents](https://github.com/GetStream/Agents) | 8,328 | Go | Quickly build text, voice and video agents. Fast, Go based Agent backend with SDKs for every la… |
+| [usemoss/moss](https://github.com/usemoss/moss) | 7,985 | Python | Low-latency LLM inference with built-in retrieval for voice, web, and long-running agents. Pyth… |
+| [lymvista/DeskDive](https://github.com/lymvista/DeskDive) | 7,640 | Rust | Native Rust alternative to OpenAI Skydive (<= 25 MiB) for Linux, macOS & Windows. Reuse your co… |
+| [codeWithNitish01/OpenUltron](https://github.com/codeWithNitish01/OpenUltron) | 6,791 | Python | Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your… |
+| [dograh-hq/dograh](https://github.com/dograh-hq/dograh) | 6,508 | Python | Open source voice AI platform. Self-hosted alternative to Vapi and Retell. On Prem, BYOK across… |
+| [ysharma3501/LuxTTS](https://github.com/ysharma3501/LuxTTS) | 5,927 | Python | A high-quality rapid TTS voice cloning model that reaches speeds of 150x realtime. |
+| [Anil-matcha/open-skydive](https://github.com/Anil-matcha/open-skydive) | 5,105 | Python | Open-source voice-and-screen agent. Say it, your Mac does it. |
 
 _表格仅展示前 20 个，其余见 [`related.json`](related.json)。_
 
